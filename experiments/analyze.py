@@ -93,12 +93,39 @@ def table_wide(df, sizes, path):
     open(path, 'w').write('\n'.join(lines) + '\n')
 
 
+def table_bnb(res, path):
+    D = pd.read_csv(os.path.join(res, 'bnb.csv'))
+    ok = {m: D[f'{m}_status'] == 'optimal' for m in ('std', 'greedy_root', 'greedy')}
+    gm = lambda x: float(np.exp(np.log(x).mean())) if len(x) else np.nan
+    lines, prev = [], None
+    for g in ['rho0.5_pos_normal', 'rho0.5_mix_normal', 'rho0.5_pos_row', 'rho0.5_mix_row']:
+        for n in sorted(D.n.unique()):
+            d = D[(D.group == g) & (D.n == n)]
+            if d.empty:
+                continue
+            b = d[ok['std'][d.index] & ok['greedy_root'][d.index] & ok['greedy'][d.index]]
+            _, dd, ds = GROUP_LABEL[g]
+            first = g != prev
+            if first and prev is not None:
+                lines.append(r'\hline')
+            prev = g
+            lines.append(' & '.join([
+                dd if first else '', ds if first else '', str(n),
+                f"{int(ok['std'][d.index].sum())}/{int(ok['greedy_root'][d.index].sum())}/{int(ok['greedy'][d.index].sum())}",
+                f'{b.std_iters.median():.0f}',
+                fmt(gm(b.greedy_root_iters / b.std_iters)), fmt(gm(b.greedy_iters / b.std_iters)),
+                fmt(gm(b.greedy_root_time / b.std_time)), fmt(gm(b.greedy_time / b.std_time))]) + r' \\')
+    open(path, 'w').write('\n'.join(lines) + '\n')
+
+
 def main(res, out):
     os.makedirs(out, exist_ok=True)
     small = prepare(pd.read_csv(os.path.join(res, 'small.csv')))
     table_error(small, [5, 10, 15, 20], os.path.join(out, 'table_error.tex'))
     wide = prepare(pd.read_csv(os.path.join(res, 'wide.csv')))
     table_wide(wide, [5, 10, 15], os.path.join(out, 'table_wide.tex'))
+    if os.path.exists(os.path.join(res, 'bnb.csv')):
+        table_bnb(res, os.path.join(out, 'table_bnb.tex'))
     # summary used in the text
     s = small.groupby(['group', 'n']).agg(
         N=('k', 'size'), std=('r_std', 'mean'), greedy=('r_greedy', 'mean'), lp=('r_lp_restr', 'mean'),
