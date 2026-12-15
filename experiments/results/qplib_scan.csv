@@ -1,0 +1,709 @@
+file,name,typ,n,nnzQ,nonconvex,budget_ratio,frac_diag_pos,red_total,red_cvx,err,skipped
+QPLIB_0018.qplib.zip,"QPLIB_0018               ILOG QPLIB_0018.lp with n = 50, m = 1",QCL,50.0,1275.0,True,0.0015250251641808646,1.0,0.09986700433852486,0.09986700433852486,,
+QPLIB_0343.qplib.zip,"QPLIB_0343               ILOG QPLIB_0343.lp with n = 50, m = 1",QCL,50.0,1275.0,True,0.0015250326882860583,1.0,0.0998670856346062,0.0998670856346062,,
+QPLIB_0911.qplib.zip,"QPLIB_0911               ILOG QPLIB_0911.lp with n = 50, m = 50",QCQ,50.0,650.0,True,0.02723685724750813,0.5,1.3810125912597662,1.0439086782747728,,
+QPLIB_0975.qplib.zip,"QPLIB_0975               ILOG QPLIB_0975.lp with n = 50, m = 10",QCQ,50.0,650.0,True,0.035790507335412385,0.3,1.5392790237786456,0.7114605693714828,,
+QPLIB_1055.qplib.zip,"QPLIB_1055               ILOG QPLIB_1055.lp with n = 40, m = 20",QCQ,40.0,820.0,True,0.020470024437724568,0.45,1.2011684800285258,0.5322379472659028,,
+QPLIB_1143.qplib.zip,"QPLIB_1143               ILOG QPLIB_1143.lp with n = 40, m = 24",QCQ,40.0,797.0,True,0.013125954624041009,0.45,0.6540133956877603,0.2935335712929318,,
+QPLIB_1157.qplib.zip,"QPLIB_1157               ILOG QPLIB_1157.lp with n = 40, m = 9",QCQ,40.0,776.0,True,0.050665399239543725,0.975,2.5367093373493965,2.5367093373493965,,
+QPLIB_1353.qplib.zip,"QPLIB_1353               ILOG QPLIB_1353.lp with n = 50, m = 6",QCQ,50.0,1222.0,True,0.046842544103449284,0.96,2.1458459997854153,2.1458459997854153,,
+QPLIB_1423.qplib.zip,"QPLIB_1423               ILOG QPLIB_1423.lp with n = 40, m = 24",QCQ,40.0,782.0,True,0.03607752121337551,0.05,1.7998894416804865,0.008844665561083471,,
+QPLIB_1437.qplib.zip,"QPLIB_1437               ILOG QPLIB_1437.lp with n = 50, m = 11",QCQ,50.0,1219.0,True,0.015095554350772568,0.6,0.7910529187124928,0.47887494696005345,,
+QPLIB_1451.qplib.zip,"QPLIB_1451               ILOG QPLIB_1451.lp with n = 60, m = 66",QCQ,60.0,897.0,True,0.0,0.18333333333333332,0.37553980327795006,0.12555528655319767,,
+QPLIB_1493.qplib.zip,"QPLIB_1493               ILOG QPLIB_1493.lp with n = 40, m = 5",QCQ,40.0,798.0,True,0.012280771210261688,0.6,0.669337826542661,0.382763058389609,,
+QPLIB_1507.qplib.zip,"QPLIB_1507               ILOG QPLIB_1507.lp with n = 30, m = 33",QCQ,30.0,446.0,True,0.07128665869611084,0.9333333333333333,3.492606078620792,3.455450694805677,,
+QPLIB_1535.qplib.zip,"QPLIB_1535               ILOG QPLIB_1535.lp with n = 60, m = 66",QCQ,60.0,1727.0,True,0.009854368932038834,0.3,0.6228144064119252,0.13783597518952448,,
+QPLIB_1619.qplib.zip,"QPLIB_1619               ILOG QPLIB_1619.lp with n = 50, m = 30",QCQ,50.0,1217.0,True,0.011037023505054195,0.44,0.7131260715857192,0.270077533494166,,
+QPLIB_1661.qplib.zip,"QPLIB_1661               ILOG QPLIB_1661.lp with n = 60, m = 13",QCQ,60.0,1746.0,True,0.01325022966214147,0.7333333333333333,0.7780910541385258,0.5923108867178103,,
+QPLIB_1675.qplib.zip,"QPLIB_1675               ILOG QPLIB_1675.lp with n = 60, m = 13",QCQ,60.0,896.0,True,0.004652420556704004,0.31666666666666665,0.389697128088974,0.22301594215524,,
+QPLIB_1703.qplib.zip,"QPLIB_1703               ILOG QPLIB_1703.lp with n = 60, m = 36",QCQ,60.0,1792.0,True,0.010459002929984973,0.3333333333333333,0.4581765557163529,0.14761215629522426,,
+QPLIB_1745.qplib.zip,"QPLIB_1745               ILOG QPLIB_1745.lp with n = 50, m = 55",QCQ,50.0,623.0,True,0.0034338268063060554,0.2,0.5048612277777061,0.1404306828118875,,
+QPLIB_1773.qplib.zip,"QPLIB_1773               ILOG QPLIB_1773.lp with n = 60, m = 7",QCQ,60.0,1734.0,True,0.010944551152110486,0.45,0.5838218053927311,0.27667057444314186,,
+QPLIB_1886.qplib.zip,"QPLIB_1886               ILOG QPLIB_1886.lp with n = 50, m = 50",QCQ,50.0,625.0,True,0.0,0.0,0.0,0.0,,
+QPLIB_1913.qplib.zip,"QPLIB_1913               ILOG QPLIB_1913.lp with n = 48, m = 48",QCQ,48.0,287.0,True,0.0,0.0,0.0,0.0,,
+QPLIB_1922.qplib.zip,"QPLIB_1922               ILOG QPLIB_1922.lp with n = 30, m = 60",QCQ,30.0,223.0,True,0.0,0.0,0.0,0.0,,
+QPLIB_1931.qplib.zip,"QPLIB_1931               ILOG QPLIB_1931.lp with n = 40, m = 40",QCQ,40.0,399.0,True,0.0,0.0,0.0,0.0,,
+QPLIB_1940.qplib.zip,"QPLIB_1940               ILOG QPLIB_1940.lp with n = 48, m = 96",QCQ,48.0,288.0,True,0.0,0.0,0.0,0.0,,
+QPLIB_1967.qplib.zip,"QPLIB_1967               ILOG QPLIB_1967.lp with n = 50, m = 75",QCQ,50.0,1272.0,True,0.011368518052739241,0.56,0.5739921212796337,0.29975594195266686,,
+QPLIB_2416.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2430.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2445.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2456.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2468.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2480.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '-0.015707963267949',
+QPLIB_2482.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2483.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2505.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2519.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2540.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2546.qplib.zip,"QPLIB_2546               ILOG QPLIB_2546.lp with n = 1015, m = 992",QCQ,1015.0,808.0,True,0.09523809523809479,0.41773399014778323,3.243501320753714,3.243501320753714,,
+QPLIB_2590.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2626.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2635.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2650.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2658.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2676.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2693.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2696.qplib.zip,"QPLIB_2696               ILOG QPLIB_2696.lp with n = 3500, m = 3495",QCQ,3500.0,400.0,,,,,,,big
+QPLIB_2698.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2703.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '-0.0078539816339744,
+QPLIB_2707.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2712.qplib.zip,"QPLIB_2712               ILOG QPLIB_2712.lp with n = 200, m = 1",QCL,200.0,20100.0,True,0.002549255399892182,1.0,0.12833078068227283,0.12833078068227283,,
+QPLIB_2714.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2738.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '-0.0314159265358979,
+QPLIB_2758.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2761.qplib.zip,"QPLIB_2761               ILOG QPLIB_2761.lp with n = 500, m = 1",QCL,500.0,125250.0,True,0.001030556738859365,1.0,0.05038470270227008,0.05038470270227008,,
+QPLIB_2784.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2819.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2823.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2834.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2862.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2881.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2894.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2967.qplib.zip,"QPLIB_2967               ILOG QPLIB_2967.lp with n = 38, m = 191",QCQ,38.0,36.0,True,0.0,0.0,0.0,0.0,,
+QPLIB_2981.qplib.zip,"QPLIB_2981               ILOG QPLIB_2981.lp with n = 2015, m = 1992",QCQ,2015.0,608.0,False,0.048780487804877565,0.1707196029776675,0.9213872406294825,0.9213872406294825,,
+QPLIB_2987.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_2993.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3029.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3034.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3049.qplib.zip,"QPLIB_3049               ILOG QPLIB_3049.lp with n = 7000, m = 6995",QCQ,7000.0,400.0,,,,,,,big
+QPLIB_3080.qplib.zip,"QPLIB_3080               ILOG QPLIB_3080.lp with n = 4015, m = 3992",QCQ,4015.0,208.0,,,,,,,big
+QPLIB_3083.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3088.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3089.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3105.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3120.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3147.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3170.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3177.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '-0.0039269908169872,
+QPLIB_3185.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3192.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3225.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3240.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3247.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3297.qplib.zip,"QPLIB_3297               ILOG QPLIB_3297.lp with n = 8015, m = 7992",QCQ,8015.0,208.0,,,,,,,big
+QPLIB_3312.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3318.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3326.qplib.zip,"QPLIB_3326               ILOG QPLIB_3326.lp with n = 1750, m = 1745",QCQ,1750.0,400.0,True,0.041988267584870106,0.09142857142857143,6.1889515557343815,6.1889515557343815,,
+QPLIB_3334.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3337.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3338.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3358.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3369.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3385.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3387.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_3416.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_6287.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_6310.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_6311.qplib.zip,,,,,,,,,,invalid literal for int() with base 10: '0.0',
+QPLIB_8495.qplib.zip,"QPLIB_8495               ILOG QPLIB_8495.lp with n = 27543, m = 8000",QCL,27543.0,22743.0,,,,,,,big
+QPLIB_8505.qplib.zip,"QPLIB_8505               ILOG QPLIB_8505.lp with n = 20050, m = 10001",QCL,20050.0,10050.0,,,,,,,big
+QPLIB_8515.qplib.zip,"QPLIB_8515               ILOG QPLIB_8515.lp with n = 16002, m = 8002",QCL,16002.0,24002.0,,,,,,,big
+QPLIB_8559.qplib.zip,"QPLIB_8559               ILOG QPLIB_8559.lp with n = 10000, m = 5000",QCL,10000.0,39984.0,,,,,,,big
+QPLIB_8567.qplib.zip,"QPLIB_8567               ILOG QPLIB_8567.lp with n = 10000, m = 7500",QCL,10000.0,39984.0,,,,,,,big
+QPLIB_8602.qplib.zip,"QPLIB_8602               ILOG QPLIB_8602.lp with n = 34552, m = 52983",QCL,34552.0,34552.0,,,,,,,big
+QPLIB_8605.qplib.zip,"QPLIB_8605               ILOG QPLIB_8605.lp with n = 5000, m = 1",QCQ,5000.0,5000.0,,,,,,,big
+QPLIB_8616.qplib.zip,"QPLIB_8616               ILOG QPLIB_8616.lp with n = 13870, m = 10404",QCL,13870.0,13870.0,,,,,,,big
+QPLIB_8685.qplib.zip,"QPLIB_8685               ILOG QPLIB_8685.lp with n = 772, m = 10000",QCQ,772.0,772.0,,,,,,,diagonal
+QPLIB_8777.qplib.zip,"QPLIB_8777               ILOG QPLIB_8777.lp with n = 10000, m = 2500",QCL,10000.0,39984.0,,,,,,,big
+QPLIB_8785.qplib.zip,"QPLIB_8785               ILOG QPLIB_8785.lp with n = 10399, m = 11362",QCL,10399.0,10399.0,,,,,,,big
+QPLIB_8790.qplib.zip,QPLIB_8790               ILOG QPLIB_8790.lp with n = 39204,QCB,39204.0,117216.0,,,,,,,big
+QPLIB_8792.qplib.zip,QPLIB_8792               ILOG QPLIB_8792.lp with n = 15129,QCB,15129.0,45141.0,,,,,,,big
+QPLIB_8845.qplib.zip,"QPLIB_8845               ILOG QPLIB_8845.lp with n = 1546, m = 777",QCL,1546.0,58114.0,False,0.0547945205479452,0.2846054333764554,2.610855873430421,2.610855873430421,,
+QPLIB_8906.qplib.zip,"QPLIB_8906               ILOG QPLIB_8906.lp with n = 5223, m = 835",QCL,5223.0,56975.0,,,,,,,big
+QPLIB_8938.qplib.zip,"QPLIB_8938               ILOG QPLIB_8938.lp with n = 4001, m = 7999",QCL,4001.0,4000.0,,,,,,,big
+QPLIB_8991.qplib.zip,QPLIB_8991               ILOG QPLIB_8991.lp with n = 14400,QCB,14400.0,42960.0,,,,,,,big
+QPLIB_9002.qplib.zip,"QPLIB_9002               ILOG QPLIB_9002.lp with n = 2890, m = 1649",QCL,2890.0,2890.0,,,,,,,diagonal
+QPLIB_9004.qplib.zip,"QPLIB_9004               ILOG QPLIB_9004.lp with n = 40000, m = 20002",QCQ,40000.0,10000.0,,,,,,,big
+A0ENDNDL.qplib.zip,"A0ENDNDL                 CUTEst A0ENDNDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A0ENINDL.qplib.zip,"A0ENINDL                 CUTEst A0ENINDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A0ENSNDL.qplib.zip,"A0ENSNDL                 CUTEst A0ENSNDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A0ESDNDL.qplib.zip,"A0ESDNDL                 CUTEst A0ESDNDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A0ESINDL.qplib.zip,"A0ESINDL                 CUTEst A0ESINDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A0ESSNDL.qplib.zip,"A0ESSNDL                 CUTEst A0ESSNDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A0NNDNDL.qplib.zip,"A0NNDNDL                 CUTEst A0NNDNDL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A0NNDNIL.qplib.zip,"A0NNDNIL                 CUTEst A0NNDNIL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A0NNDNSL.qplib.zip,"A0NNDNSL                 CUTEst A0NNDNSL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A0NNSNSL.qplib.zip,"A0NNSNSL                 CUTEst A0NNSNSL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A0NSDSDL.qplib.zip,"A0NSDSDL                 CUTEst A0NSDSDL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A0NSDSDS.qplib.zip,"A0NSDSDS                 CUTEst A0NSDSDS.SIF with n = 6012, m = 2004",QCL,6012.0,4008.0,,,,,,,big
+A0NSDSIL.qplib.zip,"A0NSDSIL                 CUTEst A0NSDSIL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A0NSDSSL.qplib.zip,"A0NSDSSL                 CUTEst A0NSDSSL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A0NSSSSL.qplib.zip,"A0NSSSSL                 CUTEst A0NSSSSL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A2ENDNDL.qplib.zip,"A2ENDNDL                 CUTEst A2ENDNDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A2ENINDL.qplib.zip,"A2ENINDL                 CUTEst A2ENINDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A2ENSNDL.qplib.zip,"A2ENSNDL                 CUTEst A2ENSNDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A2ESDNDL.qplib.zip,"A2ESDNDL                 CUTEst A2ESDNDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A2ESINDL.qplib.zip,"A2ESINDL                 CUTEst A2ESINDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A2ESSNDL.qplib.zip,"A2ESSNDL                 CUTEst A2ESSNDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A2NNDNDL.qplib.zip,"A2NNDNDL                 CUTEst A2NNDNDL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A2NNDNIL.qplib.zip,"A2NNDNIL                 CUTEst A2NNDNIL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A2NNDNSL.qplib.zip,"A2NNDNSL                 CUTEst A2NNDNSL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A2NNSNSL.qplib.zip,"A2NNSNSL                 CUTEst A2NNSNSL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A2NSDSDL.qplib.zip,"A2NSDSDL                 CUTEst A2NSDSDL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A2NSDSIL.qplib.zip,"A2NSDSIL                 CUTEst A2NSDSIL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A2NSDSSL.qplib.zip,"A2NSDSSL                 CUTEst A2NSDSSL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A2NSSSSL.qplib.zip,"A2NSSSSL                 CUTEst A2NSSSSL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A5ENDNDL.qplib.zip,"A5ENDNDL                 CUTEst A5ENDNDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A5ENINDL.qplib.zip,"A5ENINDL                 CUTEst A5ENINDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A5ENSNDL.qplib.zip,"A5ENSNDL                 CUTEst A5ENSNDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A5ESDNDL.qplib.zip,"A5ESDNDL                 CUTEst A5ESDNDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A5ESINDL.qplib.zip,"A5ESINDL                 CUTEst A5ESINDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A5ESSNDL.qplib.zip,"A5ESSNDL                 CUTEst A5ESSNDL.SIF with n = 45006, m = 15002",QCL,45006.0,30004.0,,,,,,,big
+A5NNDNDL.qplib.zip,"A5NNDNDL                 CUTEst A5NNDNDL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A5NNDNIL.qplib.zip,"A5NNDNIL                 CUTEst A5NNDNIL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A5NNDNSL.qplib.zip,"A5NNDNSL                 CUTEst A5NNDNSL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A5NNSNSL.qplib.zip,"A5NNSNSL                 CUTEst A5NNSNSL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A5NSDSDL.qplib.zip,"A5NSDSDL                 CUTEst A5NSDSDL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A5NSDSDM.qplib.zip,"A5NSDSDM                 CUTEst A5NSDSDM.SIF with n = 6012, m = 2004",QCL,6012.0,4008.0,,,,,,,big
+A5NSDSIL.qplib.zip,"A5NSDSIL                 CUTEst A5NSDSIL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A5NSDSSL.qplib.zip,"A5NSDSSL                 CUTEst A5NSDSSL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+A5NSSNSM.qplib.zip,"A5NSSNSM                 CUTEst A5NSSNSM.SIF with n = 6012, m = 2004",QCL,6012.0,4008.0,,,,,,,big
+A5NSSSSL.qplib.zip,"A5NSSSSL                 CUTEst A5NSSSSL.SIF with n = 60012, m = 20004",QCL,60012.0,40008.0,,,,,,,big
+ALJAZZAF.qplib.zip,"ALJAZZAF                 CUTEst ALJAZZAF.SIF with n = 1000, m = 1",QCQ,1000.0,1000.0,,,,,,,diagonal
+ALJAZZAF_10000_1.qplib.zip,"ALJAZZAF_10000_1         CUTEst ALJAZZAF.SIF with n = 10000, m = 1",QCQ,10000.0,10000.0,,,,,,,big
+ALLINQP.qplib.zip,"ALLINQP                  CUTEst ALLINQP.SIF with n = 50000, m = 25000",QCL,50000.0,99999.0,,,,,,,big
+ALLINQP_100000_50000.qplib.zip,"ALLINQP_100000_50000     CUTEst ALLINQP.SIF with n = 100000, m = 50000",QCL,100000.0,199999.0,,,,,,,big
+ALLINQP_200000_100000.qplib.zip,"ALLINQP_200000_100000    CUTEst ALLINQP.SIF with n = 200000, m = 100000",QCL,200000.0,399999.0,,,,,,,big
+ALLINQP_400000_200000.qplib.zip,"ALLINQP_400000_200000    CUTEst ALLINQP.SIF with n = 400000, m = 200000",QCL,400000.0,799999.0,,,,,,,big
+AUG2D.qplib.zip,"AUG2D                    CUTEst AUG2D.SIF with n = 20200, m = 10000",QCL,20200.0,19800.0,,,,,,,big
+AUG2DC.qplib.zip,"AUG2DC                   CUTEst AUG2DC.SIF with n = 20200, m = 10000",QCL,20200.0,20200.0,,,,,,,big
+AUG2DCQP.qplib.zip,"AUG2DCQP                 CUTEst AUG2DCQP.SIF with n = 20200, m = 10000",QCL,20200.0,20200.0,,,,,,,big
+AUG2DCQP_80400_40000.qplib.zip,"AUG2DCQP_80400_40000     CUTEst AUG2DCQP.SIF with n = 80400, m = 40000",QCL,80400.0,80400.0,,,,,,,big
+AUG2DC_80400_40000.qplib.zip,"AUG2DC_80400_40000       CUTEst AUG2DC.SIF with n = 80400, m = 40000",QCL,80400.0,80400.0,,,,,,,big
+AUG2DQP.qplib.zip,"AUG2DQP                  CUTEst AUG2DQP.SIF with n = 20200, m = 10000",QCL,20200.0,19800.0,,,,,,,big
+AUG2DQP_80400_40000.qplib.zip,"AUG2DQP_80400_40000      CUTEst AUG2DQP.SIF with n = 80400, m = 40000",QCL,80400.0,79600.0,,,,,,,big
+AUG2D_80400_40000.qplib.zip,"AUG2D_80400_40000        CUTEst AUG2D.SIF with n = 80400, m = 40000",QCL,80400.0,79600.0,,,,,,,big
+AUG3D.qplib.zip,"AUG3D                    CUTEst AUG3D.SIF with n = 27543, m = 8000",QCL,27543.0,22743.0,,,,,,,big
+AUG3DC.qplib.zip,"AUG3DC                   CUTEst AUG3DC.SIF with n = 27543, m = 8000",QCL,27543.0,27543.0,,,,,,,big
+AUG3DCQP.qplib.zip,"AUG3DCQP                 CUTEst AUG3DCQP.SIF with n = 27543, m = 8000",QCL,27543.0,27543.0,,,,,,,big
+AUG3DCQP_89013_27000.qplib.zip,"AUG3DCQP_89013_27000     CUTEst AUG3DCQP.SIF with n = 89013, m = 27000",QCL,89013.0,89013.0,,,,,,,big
+AUG3DC_89013_27000.qplib.zip,"AUG3DC_89013_27000       CUTEst AUG3DC.SIF with n = 89013, m = 27000",QCL,89013.0,89013.0,,,,,,,big
+AUG3DQP.qplib.zip,"AUG3DQP                  CUTEst AUG3DQP.SIF with n = 27543, m = 8000",QCL,27543.0,22743.0,,,,,,,big
+AUG3DQP_89013_27000.qplib.zip,"AUG3DQP_89013_27000      CUTEst AUG3DQP.SIF with n = 89013, m = 27000",QCL,89013.0,78213.0,,,,,,,big
+AUG3D_89013_27000.qplib.zip,"AUG3D_89013_27000        CUTEst AUG3D.SIF with n = 89013, m = 27000",QCL,89013.0,78213.0,,,,,,,big
+AVGASA.qplib.zip,"AVGASA                   CUTEst AVGASA.SIF with n = 8, m = 10",QCL,8.0,15.0,False,1.6666666666666667,1.0,26.666666666666668,26.666666666666668,,
+AVGASB.qplib.zip,"AVGASB                   CUTEst AVGASB.SIF with n = 8, m = 10",QCL,8.0,15.0,False,2.0,1.0,23.333333333333332,23.333333333333332,,
+BDRY2.qplib.zip,"BDRY2                    CUTEst BDRY2.SIF with n = 251001, m = 250498",QCL,251001.0,63001.0,,,,,,,big
+BIGGSB1.qplib.zip,BIGGSB1                  CUTEst BIGGSB1.SIF with n = 5000,QCB,5000.0,9999.0,,,,,,,big
+BIGGSB1_10000.qplib.zip,BIGGSB1_10000            CUTEst BIGGSB1.SIF with n = 10000,QCB,10000.0,19999.0,,,,,,,big
+BIGGSB1_20000.qplib.zip,BIGGSB1_20000            CUTEst BIGGSB1.SIF with n = 20000,QCB,20000.0,39999.0,,,,,,,big
+BIGGSC4.qplib.zip,"BIGGSC4                  CUTEst BIGGSC4.SIF with n = 4, m = 7",QCL,4.0,2.0,True,0.0,0.0,0.0,0.0,,
+BLOCKQP1.qplib.zip,"BLOCKQP1                 CUTEst BLOCKQP1.SIF with n = 10010, m = 5001",QCL,10010.0,5010.0,,,,,,,big
+BLOCKQP1_20050_10001.qplib.zip,"BLOCKQP1_20050_10001     CUTEst BLOCKQP1.SIF with n = 20050, m = 10001",QCL,20050.0,10050.0,,,,,,,big
+BLOCKQP2.qplib.zip,"BLOCKQP2                 CUTEst BLOCKQP2.SIF with n = 10010, m = 5001",QCL,10010.0,5010.0,,,,,,,big
+BLOCKQP2_20050_10001.qplib.zip,"BLOCKQP2_20050_10001     CUTEst BLOCKQP2.SIF with n = 20050, m = 10001",QCL,20050.0,10050.0,,,,,,,big
+BLOCKQP3.qplib.zip,"BLOCKQP3                 CUTEst BLOCKQP3.SIF with n = 10010, m = 5001",QCL,10010.0,5010.0,,,,,,,big
+BLOCKQP3_20050_10001.qplib.zip,"BLOCKQP3_20050_10001     CUTEst BLOCKQP3.SIF with n = 20050, m = 10001",QCL,20050.0,10050.0,,,,,,,big
+BLOCKQP4.qplib.zip,"BLOCKQP4                 CUTEst BLOCKQP4.SIF with n = 10010, m = 5001",QCL,10010.0,5010.0,,,,,,,big
+BLOCKQP4_20050_10001.qplib.zip,"BLOCKQP4_20050_10001     CUTEst BLOCKQP4.SIF with n = 20050, m = 10001",QCL,20050.0,10050.0,,,,,,,big
+BLOCKQP5.qplib.zip,"BLOCKQP5                 CUTEst BLOCKQP5.SIF with n = 10010, m = 5001",QCL,10010.0,5010.0,,,,,,,big
+BLOCKQP5_20050_10001.qplib.zip,"BLOCKQP5_20050_10001     CUTEst BLOCKQP5.SIF with n = 20050, m = 10001",QCL,20050.0,10050.0,,,,,,,big
+BLOWEYA.qplib.zip,"BLOWEYA                  CUTEst BLOWEYA.SIF with n = 4002, m = 2002",QCL,4002.0,6002.0,,,,,,,big
+BLOWEYA_16002_8002.qplib.zip,"BLOWEYA_16002_8002       CUTEst BLOWEYA.SIF with n = 16002, m = 8002",QCL,16002.0,24002.0,,,,,,,big
+BLOWEYA_8002_4002.qplib.zip,"BLOWEYA_8002_4002        CUTEst BLOWEYA.SIF with n = 8002, m = 4002",QCL,8002.0,12002.0,,,,,,,big
+BLOWEYB.qplib.zip,"BLOWEYB                  CUTEst BLOWEYB.SIF with n = 4002, m = 2002",QCL,4002.0,6002.0,,,,,,,big
+BLOWEYB_16002_8002.qplib.zip,"BLOWEYB_16002_8002       CUTEst BLOWEYB.SIF with n = 16002, m = 8002",QCL,16002.0,24002.0,,,,,,,big
+BLOWEYB_8002_4002.qplib.zip,"BLOWEYB_8002_4002        CUTEst BLOWEYB.SIF with n = 8002, m = 4002",QCL,8002.0,12002.0,,,,,,,big
+BLOWEYC.qplib.zip,"BLOWEYC                  CUTEst BLOWEYC.SIF with n = 4002, m = 2002",QCL,4002.0,6002.0,,,,,,,big
+BLOWEYC_16002_8002.qplib.zip,"BLOWEYC_16002_8002       CUTEst BLOWEYC.SIF with n = 16002, m = 8002",QCL,16002.0,24002.0,,,,,,,big
+BLOWEYC_8002_4002.qplib.zip,"BLOWEYC_8002_4002        CUTEst BLOWEYC.SIF with n = 8002, m = 4002",QCL,8002.0,12002.0,,,,,,,big
+BOYD1.qplib.zip,"BOYD1                    CUTEst BOYD1.SIF with n = 93261, m = 18",QCL,93261.0,93261.0,,,,,,,big
+BOYD2.qplib.zip,"BOYD2                    CUTEst BOYD2.SIF with n = 93263, m = 186531",QCL,93263.0,2.0,,,,,,,big
+BQP1VAR.qplib.zip,BQP1VAR                  CUTEst BQP1VAR.SIF with n = 1,QCB,1.0,1.0,,,,,,,diagonal
+BQPGABIM.qplib.zip,BQPGABIM                 CUTEst BQPGABIM.SIF with n = 50,QCB,50.0,172.0,False,0.8309927493991505,1.0,23.447709295696143,23.447709295696143,,
+BQPGASIM.qplib.zip,BQPGASIM                 CUTEst BQPGASIM.SIF with n = 50,QCB,50.0,172.0,False,0.8309927493991505,1.0,23.447709295696143,23.447709295696143,,
+BQPGAUSS.qplib.zip,BQPGAUSS                 CUTEst BQPGAUSS.SIF with n = 2003,QCB,2003.0,9298.0,False,0.5,1.0,19.896842158881842,19.896842158881842,,
+BT1.qplib.zip,"BT1                      CUTEst BT1.SIF with n = 2, m = 1",QCQ,2.0,2.0,,,,,,,diagonal
+BT12.qplib.zip,"BT12                     CUTEst BT12.SIF with n = 5, m = 3",QCQ,5.0,2.0,,,,,,,diagonal
+BT2.qplib.zip,"BT2                      CUTEst BT2.SIF with n = 3, m = 1",QCQ,3.0,3.0,False,1.5,0.6666666666666666,28.571428571428573,28.571428571428573,,
+BT4.qplib.zip,"BT4                      CUTEst BT4.SIF with n = 3, m = 2",QCQ,3.0,0.0,,,,,,,noQ
+BT5.qplib.zip,"BT5                      CUTEst BT5.SIF with n = 3, m = 2",QCQ,3.0,5.0,True,2.0,0.0,25.0,0.0,,
+BT8.qplib.zip,"BT8                      CUTEst BT8.SIF with n = 5, m = 2",QCQ,5.0,3.0,,,,,,,diagonal
+BTS4.qplib.zip,"BTS4                     CUTEst BTS4.SIF with n = 36570, m = 36310",QCL,36570.0,36570.0,,,,,,,big
+CBS.qplib.zip,"CBS                      CUTEst CBS.SIF with n = 11163, m = 244",QCL,11163.0,11163.0,,,,,,,big
+CHENHARK.qplib.zip,CHENHARK                 CUTEst CHENHARK.SIF with n = 5000,QCB,5000.0,14997.0,,,,,,,big
+CHENHARK_10000.qplib.zip,CHENHARK_10000           CUTEst CHENHARK.SIF with n = 10000,QCB,10000.0,29997.0,,,,,,,big
+CHENHARK_50000.qplib.zip,CHENHARK_50000           CUTEst CHENHARK.SIF with n = 50000,QCB,50000.0,149997.0,,,,,,,big
+CONT-050.qplib.zip,"CONT-050                 CUTEst CONT-050.SIF with n = 2597, m = 2401",QCL,2597.0,2597.0,,,,,,,diagonal
+CONT-100.qplib.zip,"CONT-100                 CUTEst CONT-100.SIF with n = 10197, m = 9801",QCL,10197.0,10197.0,,,,,,,big
+CONT-101.qplib.zip,"CONT-101                 CUTEst CONT-101.SIF with n = 10197, m = 10098",QCL,10197.0,2700.0,,,,,,,big
+CONT-200.qplib.zip,"CONT-200                 CUTEst CONT-200.SIF with n = 40397, m = 39601",QCL,40397.0,40397.0,,,,,,,big
+CONT-201.qplib.zip,"CONT-201                 CUTEst CONT-201.SIF with n = 40397, m = 40198",QCL,40397.0,10400.0,,,,,,,big
+CONT-300.qplib.zip,"CONT-300                 CUTEst CONT-300.SIF with n = 90597, m = 90298",QCL,90597.0,23100.0,,,,,,,big
+CONT5-QP.qplib.zip,"CONT5-QP                 CUTEst CONT5-QP.SIF with n = 40601, m = 40200",QCL,40601.0,401.0,,,,,,,big
+CONT5-QP_1003001_1001000.qplib.zip,"CONT5-QP_1003001_1001000 CUTEst CONT5-QP.SIF with n = 1003001, m = 1001000",QCL,1003001.0,2001.0,,,,,,,big
+CONT5-QP_161201_160400.qplib.zip,"CONT5-QP_161201_160400   CUTEst CONT5-QP.SIF with n = 161201, m = 160400",QCL,161201.0,801.0,,,,,,,big
+CONT5-QP_361801_360600.qplib.zip,"CONT5-QP_361801_360600   CUTEst CONT5-QP.SIF with n = 361801, m = 360600",QCL,361801.0,1201.0,,,,,,,big
+CONT5-QP_642401_640800.qplib.zip,"CONT5-QP_642401_640800   CUTEst CONT5-QP.SIF with n = 642401, m = 640800",QCL,642401.0,1601.0,,,,,,,big
+CONT5-QP_90901_90300.qplib.zip,"CONT5-QP_90901_90300     CUTEst CONT5-QP.SIF with n = 90901, m = 90300",QCL,90901.0,601.0,,,,,,,big
+CONT6-QQ.qplib.zip,"CONT6-QQ                 CUTEst CONT6-QQ.SIF with n = 20002, m = 10197",QCQ,20002.0,19602.0,,,,,,,big
+CONT6-QQ_80002_40397.qplib.zip,"CONT6-QQ_80002_40397     CUTEst CONT6-QQ.SIF with n = 80002, m = 40397",QCQ,80002.0,79202.0,,,,,,,big
+CVXBQP1.qplib.zip,CVXBQP1                  CUTEst CVXBQP1.SIF with n = 10000,QCB,10000.0,39984.0,,,,,,,big
+CVXBQP1_100000.qplib.zip,CVXBQP1_100000           CUTEst CVXBQP1.SIF with n = 100000,QCB,100000.0,399984.0,,,,,,,big
+CVXQP1.qplib.zip,"CVXQP1                   CUTEst CVXQP1.SIF with n = 10000, m = 5000",QCL,10000.0,39984.0,,,,,,,big
+CVXQP1_100000_50000.qplib.zip,"CVXQP1_100000_50000      CUTEst CVXQP1.SIF with n = 100000, m = 50000",QCL,100000.0,399984.0,,,,,,,big
+CVXQP1_L.qplib.zip,"CVXQP1_L                 CUTEst CVXQP1_L.SIF with n = 10000, m = 5000",QCL,10000.0,39984.0,,,,,,,big
+CVXQP1_M.qplib.zip,"CVXQP1_M                 CUTEst CVXQP1_M.SIF with n = 1000, m = 500",QCL,1000.0,3984.0,False,0.5,1.0,19.58493433771082,19.58493433771082,,
+CVXQP1_S.qplib.zip,"CVXQP1_S                 CUTEst CVXQP1_S.SIF with n = 100, m = 50",QCL,100.0,386.0,False,0.5,1.0,19.43504330446369,19.43504330446369,,
+CVXQP2.qplib.zip,"CVXQP2                   CUTEst CVXQP2.SIF with n = 10000, m = 2500",QCL,10000.0,39984.0,,,,,,,big
+CVXQP2_L.qplib.zip,"CVXQP2_L                 CUTEst CVXQP2_L.SIF with n = 10000, m = 2500",QCL,10000.0,39984.0,,,,,,,big
+CVXQP2_M.qplib.zip,"CVXQP2_M                 CUTEst CVXQP2_M.SIF with n = 1000, m = 250",QCL,1000.0,3984.0,False,0.5,1.0,19.58493433771082,19.58493433771082,,
+CVXQP2_S.qplib.zip,"CVXQP2_S                 CUTEst CVXQP2_S.SIF with n = 100, m = 25",QCL,100.0,386.0,False,0.5,1.0,19.43504330446369,19.43504330446369,,
+CVXQP3.qplib.zip,"CVXQP3                   CUTEst CVXQP3.SIF with n = 10000, m = 7500",QCL,10000.0,39984.0,,,,,,,big
+CVXQP3_L.qplib.zip,"CVXQP3_L                 CUTEst CVXQP3_L.SIF with n = 10000, m = 7500",QCL,10000.0,39984.0,,,,,,,big
+CVXQP3_M.qplib.zip,"CVXQP3_M                 CUTEst CVXQP3_M.SIF with n = 1000, m = 750",QCL,1000.0,3984.0,False,0.5,1.0,19.58493433771082,19.58493433771082,,
+CVXQP3_S.qplib.zip,"CVXQP3_S                 CUTEst CVXQP3_S.SIF with n = 100, m = 75",QCL,100.0,386.0,False,0.5,1.0,19.43504330446369,19.43504330446369,,
+DALE.qplib.zip,"DALE                     CUTEst DALE.SIF with n = 16514, m = 405",QCL,16514.0,16514.0,,,,,,,big
+DEGDIAG.qplib.zip,DEGDIAG                  CUTEst DEGDIAG.SIF with n = 100001,QCB,100001.0,100001.0,,,,,,,big
+DEGENQP.qplib.zip,"DEGENQP                  CUTEst DEGENQP.SIF with n = 50, m = 125025",QCL,50.0,50.0,,,,,,,diagonal
+DEGENQPC.qplib.zip,"DEGENQPC                 CUTEst DEGENQPC.SIF with n = 50, m = 19625",QCL,50.0,50.0,,,,,,,diagonal
+DEGENQPC_100_161750.qplib.zip,"DEGENQPC_100_161750      CUTEst DEGENQPC.SIF with n = 100, m = 161750",QCL,100.0,100.0,,,,,,,diagonal
+DEGENQPC_20_1150.qplib.zip,"DEGENQPC_20_1150         CUTEst DEGENQPC.SIF with n = 20, m = 1150",QCL,20.0,20.0,,,,,,,diagonal
+DEGENQP_20_8010.qplib.zip,"DEGENQP_20_8010          CUTEst DEGENQP.SIF with n = 20, m = 8010",QCL,20.0,20.0,,,,,,,diagonal
+DEGTRID.qplib.zip,DEGTRID                  CUTEst DEGTRID.SIF with n = 100001,QCB,100001.0,200001.0,,,,,,,big
+DEGTRID2.qplib.zip,DEGTRID2                 CUTEst DEGTRID2.SIF with n = 100001,QCB,100001.0,200001.0,,,,,,,big
+DEGTRIDL.qplib.zip,"DEGTRIDL                 CUTEst DEGTRIDL.SIF with n = 100001, m = 1",QCL,100001.0,200001.0,,,,,,,big
+DPKLO1.qplib.zip,"DPKLO1                   CUTEst DPKLO1.SIF with n = 133, m = 77",QCL,133.0,77.0,,,,,,,diagonal
+DTOC3.qplib.zip,"DTOC3                    CUTEst DTOC3.SIF with n = 4499, m = 2998",QCL,4499.0,4497.0,,,,,,,big
+DTOC3_14999_9998.qplib.zip,"DTOC3_14999_9998         CUTEst DTOC3.SIF with n = 14999, m = 9998",QCL,14999.0,14997.0,,,,,,,big
+DTOC3_2999_1998.qplib.zip,"DTOC3_2999_1998          CUTEst DTOC3.SIF with n = 2999, m = 1998",QCL,2999.0,2997.0,,,,,,,diagonal
+DTOC5.qplib.zip,"DTOC5                    CUTEst DTOC5.SIF with n = 9999, m = 4999",QCQ,9999.0,9998.0,,,,,,,big
+DTOC5_19999_9999.qplib.zip,"DTOC5_19999_9999         CUTEst DTOC5.SIF with n = 19999, m = 9999",QCQ,19999.0,19998.0,,,,,,,big
+DTOC5_99999_49999.qplib.zip,"DTOC5_99999_49999        CUTEst DTOC5.SIF with n = 99999, m = 49999",QCQ,99999.0,99998.0,,,,,,,big
+DUAL1.qplib.zip,"DUAL1                    CUTEst DUAL1.SIF with n = 85, m = 1",QCL,85.0,3558.0,False,0.0735009671179884,1.0,3.521239318866417,3.521239318866417,,
+DUAL2.qplib.zip,"DUAL2                    CUTEst DUAL2.SIF with n = 96, m = 1",QCL,96.0,4508.0,False,0.0938076674528687,1.0,4.4633929875411456,4.4633929875411456,,
+DUAL3.qplib.zip,"DUAL3                    CUTEst DUAL3.SIF with n = 111, m = 1",QCL,111.0,6108.0,False,0.10571276027762948,1.0,4.970746613501277,4.970746613501277,,
+DUAL4.qplib.zip,"DUAL4                    CUTEst DUAL4.SIF with n = 75, m = 1",QCL,75.0,2799.0,False,0.19343696027633853,1.0,8.775133089885168,8.775133089885168,,
+DUALC1.qplib.zip,"DUALC1                   CUTEst DUALC1.SIF with n = 9, m = 215",QCL,9.0,45.0,False,0.22138875184174578,1.0,16.270988510894373,16.270988510894373,,
+DUALC2.qplib.zip,"DUALC2                   CUTEst DUALC2.SIF with n = 7, m = 229",QCL,7.0,28.0,False,0.20870742184642077,1.0,13.507161893672023,13.507161893672023,,
+DUALC5.qplib.zip,"DUALC5                   CUTEst DUALC5.SIF with n = 8, m = 278",QCL,8.0,36.0,False,0.40365966228106004,1.0,18.82835667340442,18.82835667340442,,
+DUALC8.qplib.zip,"DUALC8                   CUTEst DUALC8.SIF with n = 8, m = 503",QCL,8.0,36.0,False,0.14252578617197065,1.0,11.7106497058222,11.7106497058222,,
+EIGENA2.qplib.zip,"EIGENA2                  CUTEst EIGENA2.SIF with n = 2550, m = 1275",QCQ,2550.0,2500.0,,,,,,,diagonal
+EIGENB2.qplib.zip,"EIGENB2                  CUTEst EIGENB2.SIF with n = 2550, m = 1275",QCQ,2550.0,7350.0,False,0.6,0.9803921568627451,23.233908948194664,23.233908948194664,,
+EIGENC2.qplib.zip,"EIGENC2                  CUTEst EIGENC2.SIF with n = 2652, m = 1326",QCQ,2652.0,7650.0,False,3.1666666666666665,0.9807692307692307,15.734736326930136,15.734736326930136,,
+EXDATA.qplib.zip,"EXDATA                   CUTEst EXDATA.SIF with n = 3000, m = 3001",QCL,3000.0,1125750.0,False,0.002869684607337277,0.5,0.14646358704892104,0.14646358704892104,,
+FERRISDC.qplib.zip,"FERRISDC                 CUTEst FERRISDC.SIF with n = 2200, m = 210",QCL,2200.0,221100.0,False,0.005302328371182987,0.9090909090909091,0.3507933715630267,0.3473201698647336,,
+FERRISDC_4200_220.qplib.zip,"FERRISDC_4200_220        CUTEst FERRISDC.SIF with n = 4200, m = 220",QCL,4200.0,422100.0,,,,,,,big
+FERRISDC_6300_320.qplib.zip,"FERRISDC_6300_320        CUTEst FERRISDC.SIF with n = 6300, m = 320",QCL,6300.0,948150.0,,,,,,,big
+FIVE20B.qplib.zip,"FIVE20B                  CUTEst FIVE20B.SIF with n = 34552, m = 52983",QCL,34552.0,34552.0,,,,,,,big
+FIVE20C.qplib.zip,"FIVE20C                  CUTEst FIVE20C.SIF with n = 34501, m = 58825",QCL,34501.0,34501.0,,,,,,,big
+GENHS28.qplib.zip,"GENHS28                  CUTEst GENHS28.SIF with n = 10, m = 8",QCL,10.0,19.0,False,1.0,1.0,33.333333333333336,33.333333333333336,,
+GILBERT.qplib.zip,"GILBERT                  CUTEst GILBERT.SIF with n = 5000, m = 1",QCQ,5000.0,5000.0,,,,,,,big
+GMNCASE1.qplib.zip,"GMNCASE1                 CUTEst GMNCASE1.SIF with n = 175, m = 300",QCL,175.0,11802.0,True,0.2575972232271946,0.9942857142857143,3.4455704608304605,3.4455704608304605,,
+GMNCASE2.qplib.zip,"GMNCASE2                 CUTEst GMNCASE2.SIF with n = 175, m = 1050",QCL,175.0,11803.0,False,0.34278487331203417,1.0,4.117198502047107,4.117198502047107,,
+GMNCASE3.qplib.zip,"GMNCASE3                 CUTEst GMNCASE3.SIF with n = 175, m = 1050",QCL,175.0,11803.0,False,2.2186507056622995,1.0,6.2367152823296665,6.2367152823296665,,
+GMNCASE4.qplib.zip,"GMNCASE4                 CUTEst GMNCASE4.SIF with n = 175, m = 350",QCL,175.0,15330.0,False,0.04010046030746164,1.0,1.9762991651848085,1.9762991651848085,,
+GOULDQP1.qplib.zip,"GOULDQP1                 CUTEst GOULDQP1.SIF with n = 32, m = 17",QCL,32.0,15.0,,,,,,,diagonal
+GOULDQP2.qplib.zip,"GOULDQP2                 CUTEst GOULDQP2.SIF with n = 19999, m = 9999",QCL,19999.0,19997.0,,,,,,,big
+GOULDQP2_100001_50000.qplib.zip,"GOULDQP2_100001_50000    CUTEst GOULDQP2.SIF with n = 100001, m = 50000",QCL,100001.0,99999.0,,,,,,,big
+GOULDQP3.qplib.zip,"GOULDQP3                 CUTEst GOULDQP3.SIF with n = 19999, m = 9999",QCL,19999.0,39995.0,,,,,,,big
+GOULDQP3_100001_50000.qplib.zip,"GOULDQP3_100001_50000    CUTEst GOULDQP3.SIF with n = 100001, m = 50000",QCL,100001.0,199999.0,,,,,,,big
+GRIDNETA.qplib.zip,"GRIDNETA                 CUTEst GRIDNETA.SIF with n = 7564, m = 3844",QCL,7564.0,7564.0,,,,,,,big
+GRIDNETA_13284_6724.qplib.zip,"GRIDNETA_13284_6724      CUTEst GRIDNETA.SIF with n = 13284, m = 6724",QCL,13284.0,13284.0,,,,,,,big
+GRIDNETA_20604_10404.qplib.zip,"GRIDNETA_20604_10404     CUTEst GRIDNETA.SIF with n = 20604, m = 10404",QCL,20604.0,20604.0,,,,,,,big
+GRIDNETB.qplib.zip,"GRIDNETB                 CUTEst GRIDNETB.SIF with n = 7564, m = 3844",QCL,7564.0,7564.0,,,,,,,big
+GRIDNETB_13284_6724.qplib.zip,"GRIDNETB_13284_6724      CUTEst GRIDNETB.SIF with n = 13284, m = 6724",QCL,13284.0,13284.0,,,,,,,big
+GRIDNETC.qplib.zip,"GRIDNETC                 CUTEst GRIDNETC.SIF with n = 7564, m = 3844",QCL,7564.0,7564.0,,,,,,,big
+GRIDNETC_13284_6724.qplib.zip,"GRIDNETC_13284_6724      CUTEst GRIDNETC.SIF with n = 13284, m = 6724",QCL,13284.0,13284.0,,,,,,,big
+HARKERP2.qplib.zip,HARKERP2                 CUTEst HARKERP2.SIF with n = 1000,QCB,1000.0,500500.0,False,0.0013344456307177641,1.0,0.07501875468867217,0.07501875468867217,,
+HATFLDH.qplib.zip,"HATFLDH                  CUTEst HATFLDH.SIF with n = 4, m = 7",QCL,4.0,2.0,True,0.0,0.0,0.0,0.0,,
+HIE1327D.qplib.zip,"HIE1327D                 CUTEst HIE1327D.SIF with n = 1183, m = 1443",QCL,1183.0,1183.0,,,,,,,diagonal
+HIE1372D.qplib.zip,"HIE1372D                 CUTEst HIE1372D.SIF with n = 637, m = 525",QCL,637.0,637.0,,,,,,,diagonal
+HIER13.qplib.zip,"HIER13                   CUTEst HIER13.SIF with n = 2020, m = 3313",QCL,2020.0,2020.0,,,,,,,diagonal
+HIER133A.qplib.zip,"HIER133A                 CUTEst HIER133A.SIF with n = 2197, m = 3549",QCL,2197.0,2197.0,,,,,,,diagonal
+HIER133B.qplib.zip,"HIER133B                 CUTEst HIER133B.SIF with n = 2197, m = 3549",QCL,2197.0,2197.0,,,,,,,diagonal
+HIER133C.qplib.zip,"HIER133C                 CUTEst HIER133C.SIF with n = 2197, m = 3549",QCL,2197.0,2197.0,,,,,,,diagonal
+HIER133D.qplib.zip,"HIER133D                 CUTEst HIER133D.SIF with n = 2197, m = 3549",QCL,2197.0,2197.0,,,,,,,diagonal
+HIER133E.qplib.zip,"HIER133E                 CUTEst HIER133E.SIF with n = 2197, m = 3549",QCL,2197.0,2197.0,,,,,,,diagonal
+HIER16.qplib.zip,"HIER16                   CUTEst HIER16.SIF with n = 3564, m = 5484",QCL,3564.0,3564.0,,,,,,,big
+HIER163A.qplib.zip,"HIER163A                 CUTEst HIER163A.SIF with n = 4096, m = 5376",QCL,4096.0,4096.0,,,,,,,big
+HIER163B.qplib.zip,"HIER163B                 CUTEst HIER163B.SIF with n = 4096, m = 5376",QCL,4096.0,4096.0,,,,,,,big
+HIER163C.qplib.zip,"HIER163C                 CUTEst HIER163C.SIF with n = 4096, m = 5376",QCL,4096.0,4096.0,,,,,,,big
+HIER163D.qplib.zip,"HIER163D                 CUTEst HIER163D.SIF with n = 4096, m = 5376",QCL,4096.0,4096.0,,,,,,,big
+HIER163E.qplib.zip,"HIER163E                 CUTEst HIER163E.SIF with n = 4096, m = 5376",QCL,4096.0,4096.0,,,,,,,big
+HS108.qplib.zip,"HS108                    CUTEst HS108.SIF with n = 9, m = 13",QCQ,9.0,6.0,True,0.0,0.0,0.0,0.0,,
+HS113.qplib.zip,"HS113                    CUTEst HS113.SIF with n = 10, m = 8",QCQ,10.0,11.0,False,2.0,1.0,3.7037037037037037,3.7037037037037037,,
+HS118.qplib.zip,"HS118                    CUTEst HS118.SIF with n = 15, m = 17",QCL,15.0,15.0,,,,,,,diagonal
+HS12.qplib.zip,"HS12                     CUTEst HS12.SIF with n = 2, m = 1",QCQ,2.0,3.0,False,1.5,1.0,28.571428571428573,28.571428571428573,,
+HS21.qplib.zip,"HS21                     CUTEst HS21.SIF with n = 2, m = 1",QCL,2.0,2.0,,,,,,,diagonal
+HS22.qplib.zip,"HS22                     CUTEst HS22.SIF with n = 2, m = 2",QCQ,2.0,2.0,,,,,,,diagonal
+HS23.qplib.zip,"HS23                     CUTEst HS23.SIF with n = 2, m = 5",QCQ,2.0,2.0,,,,,,,diagonal
+HS268.qplib.zip,"HS268                    CUTEst HS268.SIF with n = 5, m = 5",QCL,5.0,15.0,False,0.43776502868545775,1.0,20.74993646564139,20.74993646564139,,
+HS3.qplib.zip,HS3                      CUTEst HS3.SIF with n = 2,QCB,2.0,3.0,False,1.0,1.0,33.33333333333333,33.33333333333333,,
+HS30.qplib.zip,"HS30                     CUTEst HS30.SIF with n = 3, m = 1",QCQ,3.0,3.0,,,,,,,diagonal
+HS31.qplib.zip,"HS31                     CUTEst HS31.SIF with n = 3, m = 1",QCQ,3.0,3.0,,,,,,,diagonal
+HS35.qplib.zip,"HS35                     CUTEst HS35.SIF with n = 3, m = 1",QCL,3.0,5.0,False,1.0,1.0,30.76923076923077,30.76923076923077,,
+HS35I.qplib.zip,"HS35I                    CUTEst HS35I.SIF with n = 3, m = 1",QCL,3.0,5.0,False,1.0,1.0,30.76923076923077,30.76923076923077,,
+HS35MOD.qplib.zip,"HS35MOD                  CUTEst HS35MOD.SIF with n = 3, m = 1",QCL,3.0,5.0,False,1.0,1.0,30.76923076923077,30.76923076923077,,
+HS3MOD.qplib.zip,HS3MOD                   CUTEst HS3MOD.SIF with n = 2,QCB,2.0,3.0,False,1.0,1.0,33.333333333333336,33.333333333333336,,
+HS43.qplib.zip,"HS43                     CUTEst HS43.SIF with n = 4, m = 3",QCQ,4.0,4.0,,,,,,,diagonal
+HS44.qplib.zip,"HS44                     CUTEst HS44.SIF with n = 4, m = 6",QCL,4.0,4.0,True,0.0,0.0,0.0,0.0,,
+HS44NEW.qplib.zip,"HS44NEW                  CUTEst HS44NEW.SIF with n = 4, m = 6",QCL,4.0,4.0,True,0.0,0.0,0.0,0.0,,
+HS51.qplib.zip,"HS51                     CUTEst HS51.SIF with n = 5, m = 3",QCL,5.0,7.0,False,1.0,1.0,28.571428571428573,28.571428571428573,,
+HS52.qplib.zip,"HS52                     CUTEst HS52.SIF with n = 5, m = 3",QCL,5.0,7.0,False,1.0,1.0,9.75609756097561,9.75609756097561,,
+HS53.qplib.zip,"HS53                     CUTEst HS53.SIF with n = 5, m = 3",QCL,5.0,7.0,False,1.0,1.0,28.571428571428573,28.571428571428573,,
+HS6.qplib.zip,"HS6                      CUTEst HS6.SIF with n = 2, m = 1",QCQ,2.0,1.0,,,,,,,diagonal
+HS61.qplib.zip,"HS61                     CUTEst HS61.SIF with n = 3, m = 2",QCQ,3.0,3.0,,,,,,,diagonal
+HS63.qplib.zip,"HS63                     CUTEst HS63.SIF with n = 3, m = 2",QCQ,3.0,5.0,True,2.0,0.0,25.0,0.0,,
+HS65.qplib.zip,"HS65                     CUTEst HS65.SIF with n = 3, m = 1",QCQ,3.0,4.0,False,1.24999999971875,1.0,26.229508199140017,26.229508199140017,,
+HS76.qplib.zip,"HS76                     CUTEst HS76.SIF with n = 4, m = 3",QCL,4.0,6.0,False,1.0,1.0,28.571428571428573,28.571428571428573,,
+HS76I.qplib.zip,"HS76I                    CUTEst HS76I.SIF with n = 4, m = 3",QCL,4.0,6.0,False,1.0,1.0,28.571428571428573,28.571428571428573,,
+HS83.qplib.zip,"HS83                     CUTEst HS83.SIF with n = 5, m = 3",QCQ,5.0,2.0,True,0.0,0.2,0.0,0.0,,
+HS84.qplib.zip,"HS84                     CUTEst HS84.SIF with n = 5, m = 3",QCQ,5.0,4.0,True,0.0,0.0,0.0,0.0,,
+HUES-MOD.qplib.zip,"HUES-MOD                 CUTEst HUES-MOD.SIF with n = 5000, m = 2",QCL,5000.0,5000.0,,,,,,,big
+HUES-MOD_10000_2.qplib.zip,"HUES-MOD_10000_2         CUTEst HUES-MOD.SIF with n = 10000, m = 2",QCL,10000.0,10000.0,,,,,,,big
+HUES-MOD_1000_2.qplib.zip,"HUES-MOD_1000_2          CUTEst HUES-MOD.SIF with n = 1000, m = 2",QCL,1000.0,1000.0,,,,,,,diagonal
+HUESTIS.qplib.zip,"HUESTIS                  CUTEst HUESTIS.SIF with n = 5000, m = 2",QCL,5000.0,5000.0,,,,,,,big
+HUESTIS_10000_2.qplib.zip,"HUESTIS_10000_2          CUTEst HUESTIS.SIF with n = 10000, m = 2",QCL,10000.0,10000.0,,,,,,,big
+HUESTIS_1000_2.qplib.zip,"HUESTIS_1000_2           CUTEst HUESTIS.SIF with n = 1000, m = 2",QCL,1000.0,1000.0,,,,,,,diagonal
+JJTABEL3.qplib.zip,"JJTABEL3                 CUTEst JJTABEL3.SIF with n = 3025, m = 1650",QCL,3025.0,3025.0,,,,,,,big
+JNLBRNG1.qplib.zip,JNLBRNG1                 CUTEst JNLBRNG1.SIF with n = 10000,QCB,10000.0,29800.0,,,,,,,big
+JNLBRNG1_15625.qplib.zip,JNLBRNG1_15625           CUTEst JNLBRNG1.SIF with n = 15625,QCB,15625.0,46625.0,,,,,,,big
+JNLBRNG2.qplib.zip,JNLBRNG2                 CUTEst JNLBRNG2.SIF with n = 10000,QCB,10000.0,29800.0,,,,,,,big
+JNLBRNG2_15625.qplib.zip,JNLBRNG2_15625           CUTEst JNLBRNG2.SIF with n = 15625,QCB,15625.0,46625.0,,,,,,,big
+JNLBRNGA.qplib.zip,JNLBRNGA                 CUTEst JNLBRNGA.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+JNLBRNGA_15625.qplib.zip,JNLBRNGA_15625           CUTEst JNLBRNGA.SIF with n = 15625,QCB,15625.0,46125.0,,,,,,,big
+JNLBRNGB.qplib.zip,JNLBRNGB                 CUTEst JNLBRNGB.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+JNLBRNGB_15625.qplib.zip,JNLBRNGB_15625           CUTEst JNLBRNGB.SIF with n = 15625,QCB,15625.0,46125.0,,,,,,,big
+JUNKTURN.qplib.zip,"JUNKTURN                 CUTEst JUNKTURN.SIF with n = 10010, m = 7000",QCQ,10010.0,2999.0,,,,,,,big
+JUNKTURN_100010_70000.qplib.zip,"JUNKTURN_100010_70000    CUTEst JUNKTURN.SIF with n = 100010, m = 70000",QCQ,100010.0,29999.0,,,,,,,big
+JUNKTURN_200010_140000.qplib.zip,"JUNKTURN_200010_140000   CUTEst JUNKTURN.SIF with n = 200010, m = 140000",QCQ,200010.0,59999.0,,,,,,,big
+KISSING2.qplib.zip,"KISSING2                 CUTEst KISSING2.SIF with n = 100, m = 625",QCQ,100.0,100.0,,,,,,,diagonal
+KISSING2_800_10000.qplib.zip,"KISSING2_800_10000       CUTEst KISSING2.SIF with n = 800, m = 10000",QCQ,800.0,800.0,,,,,,,diagonal
+KSIP.qplib.zip,"KSIP                     CUTEst KSIP.SIF with n = 20, m = 1001",QCL,20.0,20.0,,,,,,,diagonal
+LASER.qplib.zip,"LASER                    CUTEst LASER.SIF with n = 1002, m = 1000",QCL,1002.0,3231.0,False,0.80000000084,1.0,28.567853589093065,28.567853589093065,,
+LEUVEN1.qplib.zip,"LEUVEN1                  CUTEst LEUVEN1.SIF with n = 1530, m = 2220",QCL,1530.0,239.0,,,,,,,diagonal
+LEUVEN2.qplib.zip,"LEUVEN2                  CUTEst LEUVEN2.SIF with n = 1530, m = 2329",QCL,1530.0,327.0,True,0.5,0.19477124183006536,19.49612113085876,19.49612113085876,,
+LEUVEN3.qplib.zip,"LEUVEN3                  CUTEst LEUVEN3.SIF with n = 1200, m = 2973",QCL,1200.0,71583.0,True,0.0008560636969749953,0.565,0.8475727342262754,0.8475727342262754,,
+LEUVEN4.qplib.zip,"LEUVEN4                  CUTEst LEUVEN4.SIF with n = 1200, m = 2973",QCL,1200.0,71583.0,True,0.0008560636915911523,0.565,0.847572733706341,0.847572733706341,,
+LEUVEN5.qplib.zip,"LEUVEN5                  CUTEst LEUVEN5.SIF with n = 1200, m = 2973",QCL,1200.0,71583.0,True,0.0008560636969749953,0.565,0.8475727342262754,0.8475727342262754,,
+LEUVEN6.qplib.zip,"LEUVEN6                  CUTEst LEUVEN6.SIF with n = 1200, m = 3091",QCL,1200.0,71583.0,True,0.0008350743775663411,0.565,0.8487739533340705,0.8487739533340705,,
+LEUVEN7.qplib.zip,"LEUVEN7                  CUTEst LEUVEN7.SIF with n = 360, m = 946",QCL,360.0,6055.0,True,8.854380865331331,0.46944444444444444,4.4874074554087535,4.4874074554087535,,
+LINCONT.qplib.zip,"LINCONT                  CUTEst LINCONT.SIF with n = 1257, m = 419",QCL,1257.0,838.0,True,0.0,0.0,0.0,0.0,,
+LISWET1.qplib.zip,"LISWET1                  CUTEst LISWET1.SIF with n = 2002, m = 2000",QCL,2002.0,2002.0,,,,,,,diagonal
+LISWET10.qplib.zip,"LISWET10                 CUTEst LISWET10.SIF with n = 2002, m = 2000",QCL,2002.0,2002.0,,,,,,,diagonal
+LISWET10_10001_10000.qplib.zip,"LISWET10_10001_10000     CUTEst LISWET10.SIF with n = 10001, m = 10000",QCL,10001.0,10001.0,,,,,,,big
+LISWET10_10002_10000.qplib.zip,"LISWET10_10002_10000     CUTEst LISWET10.SIF with n = 10002, m = 10000",QCL,10002.0,10002.0,,,,,,,big
+LISWET11.qplib.zip,"LISWET11                 CUTEst LISWET11.SIF with n = 2002, m = 2000",QCL,2002.0,2002.0,,,,,,,diagonal
+LISWET11_10001_10000.qplib.zip,"LISWET11_10001_10000     CUTEst LISWET11.SIF with n = 10001, m = 10000",QCL,10001.0,10001.0,,,,,,,big
+LISWET11_10002_10000.qplib.zip,"LISWET11_10002_10000     CUTEst LISWET11.SIF with n = 10002, m = 10000",QCL,10002.0,10002.0,,,,,,,big
+LISWET12.qplib.zip,"LISWET12                 CUTEst LISWET12.SIF with n = 2002, m = 2000",QCL,2002.0,2002.0,,,,,,,diagonal
+LISWET12_10001_10000.qplib.zip,"LISWET12_10001_10000     CUTEst LISWET12.SIF with n = 10001, m = 10000",QCL,10001.0,10001.0,,,,,,,big
+LISWET12_10002_10000.qplib.zip,"LISWET12_10002_10000     CUTEst LISWET12.SIF with n = 10002, m = 10000",QCL,10002.0,10002.0,,,,,,,big
+LISWET1_10001_10000.qplib.zip,"LISWET1_10001_10000      CUTEst LISWET1.SIF with n = 10001, m = 10000",QCL,10001.0,10001.0,,,,,,,big
+LISWET1_10002_10000.qplib.zip,"LISWET1_10002_10000      CUTEst LISWET1.SIF with n = 10002, m = 10000",QCL,10002.0,10002.0,,,,,,,big
+LISWET2.qplib.zip,"LISWET2                  CUTEst LISWET2.SIF with n = 2002, m = 2000",QCL,2002.0,2002.0,,,,,,,diagonal
+LISWET2_10001_10000.qplib.zip,"LISWET2_10001_10000      CUTEst LISWET2.SIF with n = 10001, m = 10000",QCL,10001.0,10001.0,,,,,,,big
+LISWET2_10002_10000.qplib.zip,"LISWET2_10002_10000      CUTEst LISWET2.SIF with n = 10002, m = 10000",QCL,10002.0,10002.0,,,,,,,big
+LISWET3.qplib.zip,"LISWET3                  CUTEst LISWET3.SIF with n = 2002, m = 2000",QCL,2002.0,2002.0,,,,,,,diagonal
+LISWET3_10001_10000.qplib.zip,"LISWET3_10001_10000      CUTEst LISWET3.SIF with n = 10001, m = 10000",QCL,10001.0,10001.0,,,,,,,big
+LISWET3_10002_10000.qplib.zip,"LISWET3_10002_10000      CUTEst LISWET3.SIF with n = 10002, m = 10000",QCL,10002.0,10002.0,,,,,,,big
+LISWET4.qplib.zip,"LISWET4                  CUTEst LISWET4.SIF with n = 2002, m = 2000",QCL,2002.0,2002.0,,,,,,,diagonal
+LISWET4_10001_10000.qplib.zip,"LISWET4_10001_10000      CUTEst LISWET4.SIF with n = 10001, m = 10000",QCL,10001.0,10001.0,,,,,,,big
+LISWET4_10002_10000.qplib.zip,"LISWET4_10002_10000      CUTEst LISWET4.SIF with n = 10002, m = 10000",QCL,10002.0,10002.0,,,,,,,big
+LISWET5.qplib.zip,"LISWET5                  CUTEst LISWET5.SIF with n = 2002, m = 2000",QCL,2002.0,2002.0,,,,,,,diagonal
+LISWET5_10001_10000.qplib.zip,"LISWET5_10001_10000      CUTEst LISWET5.SIF with n = 10001, m = 10000",QCL,10001.0,10001.0,,,,,,,big
+LISWET5_10002_10000.qplib.zip,"LISWET5_10002_10000      CUTEst LISWET5.SIF with n = 10002, m = 10000",QCL,10002.0,10002.0,,,,,,,big
+LISWET6.qplib.zip,"LISWET6                  CUTEst LISWET6.SIF with n = 2002, m = 2000",QCL,2002.0,2002.0,,,,,,,diagonal
+LISWET6_10001_10000.qplib.zip,"LISWET6_10001_10000      CUTEst LISWET6.SIF with n = 10001, m = 10000",QCL,10001.0,10001.0,,,,,,,big
+LISWET6_10002_10000.qplib.zip,"LISWET6_10002_10000      CUTEst LISWET6.SIF with n = 10002, m = 10000",QCL,10002.0,10002.0,,,,,,,big
+LISWET7.qplib.zip,"LISWET7                  CUTEst LISWET7.SIF with n = 2002, m = 2000",QCL,2002.0,2002.0,,,,,,,diagonal
+LISWET7_10001_10000.qplib.zip,"LISWET7_10001_10000      CUTEst LISWET7.SIF with n = 10001, m = 10000",QCL,10001.0,10001.0,,,,,,,big
+LISWET7_10002_10000.qplib.zip,"LISWET7_10002_10000      CUTEst LISWET7.SIF with n = 10002, m = 10000",QCL,10002.0,10002.0,,,,,,,big
+LISWET8.qplib.zip,"LISWET8                  CUTEst LISWET8.SIF with n = 2002, m = 2000",QCL,2002.0,2002.0,,,,,,,diagonal
+LISWET8_10001_10000.qplib.zip,"LISWET8_10001_10000      CUTEst LISWET8.SIF with n = 10001, m = 10000",QCL,10001.0,10001.0,,,,,,,big
+LISWET8_10002_10000.qplib.zip,"LISWET8_10002_10000      CUTEst LISWET8.SIF with n = 10002, m = 10000",QCL,10002.0,10002.0,,,,,,,big
+LISWET9.qplib.zip,"LISWET9                  CUTEst LISWET9.SIF with n = 2002, m = 2000",QCL,2002.0,2002.0,,,,,,,diagonal
+LISWET9_10001_10000.qplib.zip,"LISWET9_10001_10000      CUTEst LISWET9.SIF with n = 10001, m = 10000",QCL,10001.0,10001.0,,,,,,,big
+LISWET9_10002_10000.qplib.zip,"LISWET9_10002_10000      CUTEst LISWET9.SIF with n = 10002, m = 10000",QCL,10002.0,10002.0,,,,,,,big
+LOTSCHD.qplib.zip,"LOTSCHD                  CUTEst LOTSCHD.SIF with n = 12, m = 7",QCL,12.0,6.0,,,,,,,diagonal
+MARATOS.qplib.zip,"MARATOS                  CUTEst MARATOS.SIF with n = 2, m = 1",QCQ,2.0,2.0,,,,,,,diagonal
+MISTAKE.qplib.zip,"MISTAKE                  CUTEst MISTAKE.SIF with n = 9, m = 13",QCQ,9.0,6.0,True,0.0,0.0,0.0,0.0,,
+MOSARQP1.qplib.zip,"MOSARQP1                 CUTEst MOSARQP1.SIF with n = 2500, m = 700",QCL,2500.0,2545.0,False,0.6466333748306441,1.0,0.19110169109552216,0.19110169109552216,,
+MOSARQP1_2500_700.qplib.zip,"MOSARQP1_2500_700        CUTEst MOSARQP1.SIF with n = 2500, m = 700",QCL,2500.0,2545.0,False,1.048828852054458,1.0,0.2085253819927303,0.2085253819927303,,
+MOSARQP2.qplib.zip,"MOSARQP2                 CUTEst MOSARQP2.SIF with n = 2500, m = 700",QCL,2500.0,2545.0,False,0.6466333748306441,1.0,0.19110169109552216,0.19110169109552216,,
+MOSARQP2_2500_700.qplib.zip,"MOSARQP2_2500_700        CUTEst MOSARQP2.SIF with n = 2500, m = 700",QCL,2500.0,2545.0,False,1.048828852054458,1.0,0.2085253819927303,0.2085253819927303,,
+MPC1.qplib.zip,"MPC1                     CUTEst MPC1.SIF with n = 2550, m = 3833",QCL,2550.0,547.0,False,0.5,0.1952941176470588,19.52869915221715,19.52869915221715,,
+MPC10.qplib.zip,"MPC10                    CUTEst MPC10.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC11.qplib.zip,"MPC11                    CUTEst MPC11.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC12.qplib.zip,"MPC12                    CUTEst MPC12.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC13.qplib.zip,"MPC13                    CUTEst MPC13.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC14.qplib.zip,"MPC14                    CUTEst MPC14.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC15.qplib.zip,"MPC15                    CUTEst MPC15.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC16.qplib.zip,"MPC16                    CUTEst MPC16.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC2.qplib.zip,"MPC2                     CUTEst MPC2.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC3.qplib.zip,"MPC3                     CUTEst MPC3.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC4.qplib.zip,"MPC4                     CUTEst MPC4.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC5.qplib.zip,"MPC5                     CUTEst MPC5.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC6.qplib.zip,"MPC6                     CUTEst MPC6.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC7.qplib.zip,"MPC7                     CUTEst MPC7.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC8.qplib.zip,"MPC8                     CUTEst MPC8.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MPC9.qplib.zip,"MPC9                     CUTEst MPC9.SIF with n = 1530, m = 2351",QCL,1530.0,357.0,True,0.5,0.21437908496732025,18.421575911947272,18.421575911947272,,
+MSS1.qplib.zip,"MSS1                     CUTEst MSS1.SIF with n = 90, m = 73",QCQ,90.0,1980.0,True,0.0,0.0,0.0,0.0,,
+MSS2.qplib.zip,"MSS2                     CUTEst MSS2.SIF with n = 756, m = 703",QCQ,756.0,142506.0,True,0.0,0.0,0.0,0.0,,
+MSS3.qplib.zip,"MSS3                     CUTEst MSS3.SIF with n = 2070, m = 1981",QCQ,2070.0,1070190.0,False,0.0,0.0,0.0,0.0,,
+NASH.qplib.zip,"NASH                     CUTEst NASH.SIF with n = 72, m = 24",QCL,72.0,48.0,True,0.0,0.0,0.0,0.0,,
+NCVXBQP1.qplib.zip,NCVXBQP1                 CUTEst NCVXBQP1.SIF with n = 10000,QCB,10000.0,39984.0,,,,,,,big
+NCVXBQP1_100000.qplib.zip,NCVXBQP1_100000          CUTEst NCVXBQP1.SIF with n = 100000,QCB,100000.0,399984.0,,,,,,,big
+NCVXBQP2.qplib.zip,NCVXBQP2                 CUTEst NCVXBQP2.SIF with n = 10000,QCB,10000.0,39982.0,,,,,,,big
+NCVXBQP2_100000.qplib.zip,NCVXBQP2_100000          CUTEst NCVXBQP2.SIF with n = 100000,QCB,100000.0,399982.0,,,,,,,big
+NCVXBQP3.qplib.zip,NCVXBQP3                 CUTEst NCVXBQP3.SIF with n = 10000,QCB,10000.0,39984.0,,,,,,,big
+NCVXBQP3_100000.qplib.zip,NCVXBQP3_100000          CUTEst NCVXBQP3.SIF with n = 100000,QCB,100000.0,399984.0,,,,,,,big
+NCVXQP1.qplib.zip,"NCVXQP1                  CUTEst NCVXQP1.SIF with n = 10000, m = 5000",QCL,10000.0,39984.0,,,,,,,big
+NCVXQP1_100000_50000.qplib.zip,"NCVXQP1_100000_50000     CUTEst NCVXQP1.SIF with n = 100000, m = 50000",QCL,100000.0,399984.0,,,,,,,big
+NCVXQP2.qplib.zip,"NCVXQP2                  CUTEst NCVXQP2.SIF with n = 10000, m = 5000",QCL,10000.0,39982.0,,,,,,,big
+NCVXQP2_100000_50000.qplib.zip,"NCVXQP2_100000_50000     CUTEst NCVXQP2.SIF with n = 100000, m = 50000",QCL,100000.0,399982.0,,,,,,,big
+NCVXQP3.qplib.zip,"NCVXQP3                  CUTEst NCVXQP3.SIF with n = 10000, m = 5000",QCL,10000.0,39984.0,,,,,,,big
+NCVXQP3_100000_50000.qplib.zip,"NCVXQP3_100000_50000     CUTEst NCVXQP3.SIF with n = 100000, m = 50000",QCL,100000.0,399984.0,,,,,,,big
+NCVXQP4.qplib.zip,"NCVXQP4                  CUTEst NCVXQP4.SIF with n = 10000, m = 2500",QCL,10000.0,39984.0,,,,,,,big
+NCVXQP4_100000_25000.qplib.zip,"NCVXQP4_100000_25000     CUTEst NCVXQP4.SIF with n = 100000, m = 25000",QCL,100000.0,399984.0,,,,,,,big
+NCVXQP5.qplib.zip,"NCVXQP5                  CUTEst NCVXQP5.SIF with n = 10000, m = 2500",QCL,10000.0,39982.0,,,,,,,big
+NCVXQP5_100000_25000.qplib.zip,"NCVXQP5_100000_25000     CUTEst NCVXQP5.SIF with n = 100000, m = 25000",QCL,100000.0,399982.0,,,,,,,big
+NCVXQP6.qplib.zip,"NCVXQP6                  CUTEst NCVXQP6.SIF with n = 10000, m = 2500",QCL,10000.0,39984.0,,,,,,,big
+NCVXQP6_100000_25000.qplib.zip,"NCVXQP6_100000_25000     CUTEst NCVXQP6.SIF with n = 100000, m = 25000",QCL,100000.0,399984.0,,,,,,,big
+NCVXQP7.qplib.zip,"NCVXQP7                  CUTEst NCVXQP7.SIF with n = 10000, m = 7500",QCL,10000.0,39984.0,,,,,,,big
+NCVXQP7_100000_75000.qplib.zip,"NCVXQP7_100000_75000     CUTEst NCVXQP7.SIF with n = 100000, m = 75000",QCL,100000.0,399984.0,,,,,,,big
+NCVXQP8.qplib.zip,"NCVXQP8                  CUTEst NCVXQP8.SIF with n = 10000, m = 7500",QCL,10000.0,39982.0,,,,,,,big
+NCVXQP8_100000_75000.qplib.zip,"NCVXQP8_100000_75000     CUTEst NCVXQP8.SIF with n = 100000, m = 75000",QCL,100000.0,399982.0,,,,,,,big
+NCVXQP9.qplib.zip,"NCVXQP9                  CUTEst NCVXQP9.SIF with n = 10000, m = 7500",QCL,10000.0,39984.0,,,,,,,big
+NCVXQP9_100000_75000.qplib.zip,"NCVXQP9_100000_75000     CUTEst NCVXQP9.SIF with n = 100000, m = 75000",QCL,100000.0,399984.0,,,,,,,big
+NGONE.qplib.zip,"NGONE                    CUTEst NGONE.SIF with n = 200, m = 5048",QCQ,200.0,200.0,True,0.0,0.0,0.0,0.0,,
+NINE12.qplib.zip,"NINE12                   CUTEst NINE12.SIF with n = 10399, m = 11362",QCL,10399.0,10399.0,,,,,,,big
+NINE5D.qplib.zip,"NINE5D                   CUTEst NINE5D.SIF with n = 10733, m = 17295",QCL,10733.0,10733.0,,,,,,,big
+NINENEW.qplib.zip,"NINENEW                  CUTEst NINENEW.SIF with n = 6546, m = 7340",QCL,6546.0,6546.0,,,,,,,big
+NOBNDTOR.qplib.zip,NOBNDTOR                 CUTEst NOBNDTOR.SIF with n = 5476,QCB,5476.0,15984.0,,,,,,,big
+NOBNDTOR_10000.qplib.zip,NOBNDTOR_10000           CUTEst NOBNDTOR.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+NOBNDTOR_14884.qplib.zip,NOBNDTOR_14884           CUTEst NOBNDTOR.SIF with n = 14884,QCB,14884.0,43920.0,,,,,,,big
+NOBNDTOR_40000.qplib.zip,NOBNDTOR_40000           CUTEst NOBNDTOR.SIF with n = 40000,QCB,40000.0,118800.0,,,,,,,big
+OBSTCLAE.qplib.zip,OBSTCLAE                 CUTEst OBSTCLAE.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+OBSTCLAE_15625.qplib.zip,OBSTCLAE_15625           CUTEst OBSTCLAE.SIF with n = 15625,QCB,15625.0,46125.0,,,,,,,big
+OBSTCLAL.qplib.zip,OBSTCLAL                 CUTEst OBSTCLAL.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+OBSTCLAL_15625.qplib.zip,OBSTCLAL_15625           CUTEst OBSTCLAL.SIF with n = 15625,QCB,15625.0,46125.0,,,,,,,big
+OBSTCLBL.qplib.zip,OBSTCLBL                 CUTEst OBSTCLBL.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+OBSTCLBL_15625.qplib.zip,OBSTCLBL_15625           CUTEst OBSTCLBL.SIF with n = 15625,QCB,15625.0,46125.0,,,,,,,big
+OBSTCLBM.qplib.zip,OBSTCLBM                 CUTEst OBSTCLBM.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+OBSTCLBM_15625.qplib.zip,OBSTCLBM_15625           CUTEst OBSTCLBM.SIF with n = 15625,QCB,15625.0,46125.0,,,,,,,big
+OBSTCLBU.qplib.zip,OBSTCLBU                 CUTEst OBSTCLBU.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+OBSTCLBU_15625.qplib.zip,OBSTCLBU_15625           CUTEst OBSTCLBU.SIF with n = 15625,QCB,15625.0,46125.0,,,,,,,big
+ODNAMUR.qplib.zip,ODNAMUR                  CUTEst ODNAMUR.SIF with n = 11130,QCB,11130.0,9385795.0,,,,,,,big
+OPTCDEG2.qplib.zip,"OPTCDEG2                 CUTEst OPTCDEG2.SIF with n = 4502, m = 3000",QCQ,4502.0,1501.0,,,,,,,big
+OPTCDEG2_150002_100000.qplib.zip,"OPTCDEG2_150002_100000   CUTEst OPTCDEG2.SIF with n = 150002, m = 100000",QCQ,150002.0,50001.0,,,,,,,big
+OPTCDEG2_30002_20000.qplib.zip,"OPTCDEG2_30002_20000     CUTEst OPTCDEG2.SIF with n = 30002, m = 20000",QCQ,30002.0,10001.0,,,,,,,big
+OPTCDEG3.qplib.zip,"OPTCDEG3                 CUTEst OPTCDEG3.SIF with n = 4502, m = 3000",QCQ,4502.0,1502.0,,,,,,,big
+OPTCDEG3_150002_100000.qplib.zip,"OPTCDEG3_150002_100000   CUTEst OPTCDEG3.SIF with n = 150002, m = 100000",QCQ,150002.0,50002.0,,,,,,,big
+OPTCDEG3_30002_20000.qplib.zip,"OPTCDEG3_30002_20000     CUTEst OPTCDEG3.SIF with n = 30002, m = 20000",QCQ,30002.0,10002.0,,,,,,,big
+OPTCNTRL.qplib.zip,"OPTCNTRL                 CUTEst OPTCNTRL.SIF with n = 32, m = 20",QCQ,32.0,11.0,,,,,,,diagonal
+OPTCTRL3.qplib.zip,"OPTCTRL3                 CUTEst OPTCTRL3.SIF with n = 4502, m = 3000",QCQ,4502.0,3000.0,,,,,,,big
+OPTCTRL3_150002_100000.qplib.zip,"OPTCTRL3_150002_100000   CUTEst OPTCTRL3.SIF with n = 150002, m = 100000",QCQ,150002.0,100000.0,,,,,,,big
+OPTCTRL3_30002_20000.qplib.zip,"OPTCTRL3_30002_20000     CUTEst OPTCTRL3.SIF with n = 30002, m = 20000",QCQ,30002.0,20000.0,,,,,,,big
+OPTCTRL6.qplib.zip,"OPTCTRL6                 CUTEst OPTCTRL6.SIF with n = 4502, m = 3000",QCQ,4502.0,3000.0,,,,,,,big
+OPTCTRL6_30002_20000.qplib.zip,"OPTCTRL6_30002_20000     CUTEst OPTCTRL6.SIF with n = 30002, m = 20000",QCQ,30002.0,20000.0,,,,,,,big
+OPTMASS.qplib.zip,"OPTMASS                  CUTEst OPTMASS.SIF with n = 30010, m = 25005",QCQ,30010.0,4.0,,,,,,,big
+OPTMASS_30010_25005.qplib.zip,"OPTMASS_30010_25005      CUTEst OPTMASS.SIF with n = 30010, m = 25005",QCQ,30010.0,4.0,,,,,,,big
+OPTMASS_6010_5005.qplib.zip,"OPTMASS_6010_5005        CUTEst OPTMASS.SIF with n = 6010, m = 5005",QCQ,6010.0,4.0,,,,,,,big
+OPTPRLOC.qplib.zip,"OPTPRLOC                 CUTEst OPTPRLOC.SIF with n = 30, m = 30",QCQ,30.0,2.0,,,,,,,diagonal
+ORTHREGA.qplib.zip,"ORTHREGA                 CUTEst ORTHREGA.SIF with n = 8197, m = 4096",QCQ,8197.0,8192.0,,,,,,,big
+ORTHREGA_131077_65536.qplib.zip,"ORTHREGA_131077_65536    CUTEst ORTHREGA.SIF with n = 131077, m = 65536",QCQ,131077.0,131072.0,,,,,,,big
+ORTHREGA_32773_16384.qplib.zip,"ORTHREGA_32773_16384     CUTEst ORTHREGA.SIF with n = 32773, m = 16384",QCQ,32773.0,32768.0,,,,,,,big
+ORTHREGB.qplib.zip,"ORTHREGB                 CUTEst ORTHREGB.SIF with n = 27, m = 6",QCQ,27.0,18.0,,,,,,,diagonal
+ORTHREGC.qplib.zip,"ORTHREGC                 CUTEst ORTHREGC.SIF with n = 5005, m = 2500",QCQ,5005.0,5000.0,,,,,,,big
+ORTHREGC_100005_50000.qplib.zip,"ORTHREGC_100005_50000    CUTEst ORTHREGC.SIF with n = 100005, m = 50000",QCQ,100005.0,100000.0,,,,,,,big
+ORTHREGC_10005_5000.qplib.zip,"ORTHREGC_10005_5000      CUTEst ORTHREGC.SIF with n = 10005, m = 5000",QCQ,10005.0,10000.0,,,,,,,big
+ORTHREGC_20005_10000.qplib.zip,"ORTHREGC_20005_10000     CUTEst ORTHREGC.SIF with n = 20005, m = 10000",QCQ,20005.0,20000.0,,,,,,,big
+OSLBQP.qplib.zip,OSLBQP                   CUTEst OSLBQP.SIF with n = 8,QCB,8.0,8.0,,,,,,,diagonal
+OSORIO.qplib.zip,"OSORIO                   CUTEst OSORIO.SIF with n = 10201, m = 202",QCL,10201.0,10201.0,,,,,,,big
+PENTDI.qplib.zip,PENTDI                   CUTEst PENTDI.SIF with n = 5000,QCB,5000.0,14996.0,,,,,,,big
+PENTDI_10000.qplib.zip,PENTDI_10000             CUTEst PENTDI.SIF with n = 10000,QCB,10000.0,29996.0,,,,,,,big
+PENTDI_50000.qplib.zip,PENTDI_50000             CUTEst PENTDI.SIF with n = 50000,QCB,50000.0,149996.0,,,,,,,big
+PORTSNQP.qplib.zip,"PORTSNQP                 CUTEst PORTSNQP.SIF with n = 100000, m = 2",QCL,100000.0,100000.0,,,,,,,big
+PORTSQP.qplib.zip,"PORTSQP                  CUTEst PORTSQP.SIF with n = 100000, m = 1",QCL,100000.0,100000.0,,,,,,,big
+POWELL20.qplib.zip,"POWELL20                 CUTEst POWELL20.SIF with n = 5000, m = 5000",QCL,5000.0,5000.0,,,,,,,big
+POWELL20_10000_10000.qplib.zip,"POWELL20_10000_10000     CUTEst POWELL20.SIF with n = 10000, m = 10000",QCL,10000.0,10000.0,,,,,,,big
+POWELL20_1000_1000.qplib.zip,"POWELL20_1000_1000       CUTEst POWELL20.SIF with n = 1000, m = 1000",QCL,1000.0,1000.0,,,,,,,diagonal
+PRIMAL1.qplib.zip,"PRIMAL1                  CUTEst PRIMAL1.SIF with n = 325, m = 85",QCL,325.0,324.0,,,,,,,diagonal
+PRIMAL2.qplib.zip,"PRIMAL2                  CUTEst PRIMAL2.SIF with n = 649, m = 96",QCL,649.0,648.0,,,,,,,diagonal
+PRIMAL3.qplib.zip,"PRIMAL3                  CUTEst PRIMAL3.SIF with n = 745, m = 111",QCL,745.0,744.0,,,,,,,diagonal
+PRIMAL4.qplib.zip,"PRIMAL4                  CUTEst PRIMAL4.SIF with n = 1489, m = 75",QCL,1489.0,1488.0,,,,,,,diagonal
+PRIMALC1.qplib.zip,"PRIMALC1                 CUTEst PRIMALC1.SIF with n = 230, m = 9",QCL,230.0,229.0,,,,,,,diagonal
+PRIMALC2.qplib.zip,"PRIMALC2                 CUTEst PRIMALC2.SIF with n = 231, m = 7",QCL,231.0,230.0,,,,,,,diagonal
+PRIMALC5.qplib.zip,"PRIMALC5                 CUTEst PRIMALC5.SIF with n = 287, m = 8",QCL,287.0,286.0,,,,,,,diagonal
+PRIMALC8.qplib.zip,"PRIMALC8                 CUTEst PRIMALC8.SIF with n = 520, m = 8",QCL,520.0,519.0,,,,,,,diagonal
+Q25FV47.qplib.zip,"Q25FV47                  CUTEst Q25FV47.SIF with n = 1571, m = 820",QCL,1571.0,59499.0,False,0.05390835579514825,0.28389560789306173,2.6016551037550943,2.6016551037550943,,
+QADLITTL.qplib.zip,"QADLITTL                 CUTEst QADLITTL.SIF with n = 97, m = 56",QCL,97.0,87.0,False,1.0,0.17525773195876287,29.62962962962963,29.62962962962963,,
+QAFIRO.qplib.zip,"QAFIRO                   CUTEst QAFIRO.SIF with n = 32, m = 27",QCL,32.0,6.0,False,5.0,0.09375,14.285714285714286,14.285714285714286,,
+QBANDM.qplib.zip,"QBANDM                   CUTEst QBANDM.SIF with n = 472, m = 305",QCL,472.0,41.0,False,5.0,0.05296610169491525,9.876543209876543,9.876543209876543,,
+QBEACONF.qplib.zip,"QBEACONF                 CUTEst QBEACONF.SIF with n = 262, m = 173",QCL,262.0,27.0,False,10.0,0.06870229007633588,8.333333333333334,8.333333333333334,,
+QBORE3D.qplib.zip,"QBORE3D                  CUTEst QBORE3D.SIF with n = 315, m = 233",QCL,315.0,78.0,False,3.0952380952380953,0.08888888888888889,18.867924528301888,18.867924528301888,,
+QBRANDY.qplib.zip,"QBRANDY                  CUTEst QBRANDY.SIF with n = 249, m = 220",QCL,249.0,65.0,False,1.6666666666666667,0.0642570281124498,23.502304147465438,23.502304147465438,,
+QCAPRI.qplib.zip,"QCAPRI                   CUTEst QCAPRI.SIF with n = 353, m = 271",QCL,353.0,894.0,False,0.2564102564102564,0.15864022662889518,13.080168776371307,13.080168776371307,,
+QE226.qplib.zip,"QE226                    CUTEst QE226.SIF with n = 282, m = 223",QCL,282.0,964.0,False,0.5643879173290938,0.2375886524822695,20.481927710843372,20.481927710843372,,
+QETAMACR.qplib.zip,"QETAMACR                 CUTEst QETAMACR.SIF with n = 688, m = 400",QCL,688.0,4447.0,False,0.45454545454545453,0.5494186046511628,17.726550079491258,17.726550079491258,,
+QFFFFF80.qplib.zip,"QFFFFF80                 CUTEst QFFFFF80.SIF with n = 854, m = 524",QCL,854.0,1916.0,False,1.25,0.3255269320843091,25.203600514359195,25.203600514359195,,
+QFORPLAN.qplib.zip,"QFORPLAN                 CUTEst QFORPLAN.SIF with n = 421, m = 161",QCL,421.0,582.0,False,0.43478260869565216,0.0855106888361045,17.270833333333332,17.270833333333332,,
+QGFRDXPN.qplib.zip,"QGFRDXPN                 CUTEst QGFRDXPN.SIF with n = 1092, m = 616",QCL,1092.0,162.0,False,5.0,0.04945054945054945,16.472303206997086,16.472303206997086,,
+QGROW15.qplib.zip,"QGROW15                  CUTEst QGROW15.SIF with n = 645, m = 300",QCL,645.0,500.0,False,0.5636311128224875,0.05891472868217054,20.155038759689923,20.155038759689923,,
+QGROW22.qplib.zip,"QGROW22                  CUTEst QGROW22.SIF with n = 946, m = 440",QCL,946.0,852.0,False,0.5460750853242321,0.06871035940803383,19.87788331071913,19.87788331071913,,
+QGROW7.qplib.zip,"QGROW7                   CUTEst QGROW7.SIF with n = 301, m = 140",QCL,301.0,357.0,False,0.621141975308642,0.09966777408637874,21.358393848782573,21.358393848782573,,
+QISRAEL.qplib.zip,"QISRAEL                  CUTEst QISRAEL.SIF with n = 142, m = 174",QCL,142.0,698.0,False,0.3389830508474576,0.29577464788732394,15.127871694841787,15.127871694841787,,
+QPBAND.qplib.zip,"QPBAND                   CUTEst QPBAND.SIF with n = 50000, m = 25000",QCL,50000.0,99999.0,,,,,,,big
+QPBAND_100000_50000.qplib.zip,"QPBAND_100000_50000      CUTEst QPBAND.SIF with n = 100000, m = 50000",QCL,100000.0,199999.0,,,,,,,big
+QPBAND_200000_100000.qplib.zip,"QPBAND_200000_100000     CUTEst QPBAND.SIF with n = 200000, m = 100000",QCL,200000.0,399999.0,,,,,,,big
+QPBAND_400000_200000.qplib.zip,"QPBAND_400000_200000     CUTEst QPBAND.SIF with n = 400000, m = 200000",QCL,400000.0,799999.0,,,,,,,big
+QPBAND_500000_250000.qplib.zip,"QPBAND_500000_250000     CUTEst QPBAND.SIF with n = 500000, m = 250000",QCL,500000.0,999999.0,,,,,,,big
+QPCBLEND.qplib.zip,"QPCBLEND                 CUTEst QPCBLEND.SIF with n = 83, m = 74",QCL,83.0,83.0,,,,,,,diagonal
+QPCBOEI1.qplib.zip,"QPCBOEI1                 CUTEst QPCBOEI1.SIF with n = 384, m = 351",QCL,384.0,384.0,,,,,,,diagonal
+QPCBOEI2.qplib.zip,"QPCBOEI2                 CUTEst QPCBOEI2.SIF with n = 143, m = 166",QCL,143.0,143.0,,,,,,,diagonal
+QPCSTAIR.qplib.zip,"QPCSTAIR                 CUTEst QPCSTAIR.SIF with n = 467, m = 356",QCL,467.0,467.0,,,,,,,diagonal
+QPILOTNO.qplib.zip,"QPILOTNO                 CUTEst QPILOTNO.SIF with n = 2172, m = 975",QCL,2172.0,485.0,False,2.361111111111111,0.0432780847145488,25.239755884917177,25.239755884917177,,
+QPNBAND.qplib.zip,"QPNBAND                  CUTEst QPNBAND.SIF with n = 50000, m = 25000",QCL,50000.0,99999.0,,,,,,,big
+QPNBAND_100000_50000.qplib.zip,"QPNBAND_100000_50000     CUTEst QPNBAND.SIF with n = 100000, m = 50000",QCL,100000.0,199999.0,,,,,,,big
+QPNBAND_200000_100000.qplib.zip,"QPNBAND_200000_100000    CUTEst QPNBAND.SIF with n = 200000, m = 100000",QCL,200000.0,399999.0,,,,,,,big
+QPNBAND_400000_200000.qplib.zip,"QPNBAND_400000_200000    CUTEst QPNBAND.SIF with n = 400000, m = 200000",QCL,400000.0,799999.0,,,,,,,big
+QPNBAND_500000_250000.qplib.zip,"QPNBAND_500000_250000    CUTEst QPNBAND.SIF with n = 500000, m = 250000",QCL,500000.0,999999.0,,,,,,,big
+QPNBLEND.qplib.zip,"QPNBLEND                 CUTEst QPNBLEND.SIF with n = 83, m = 74",QCL,83.0,83.0,,,,,,,diagonal
+QPNBOEI1.qplib.zip,"QPNBOEI1                 CUTEst QPNBOEI1.SIF with n = 384, m = 351",QCL,384.0,384.0,,,,,,,diagonal
+QPNBOEI2.qplib.zip,"QPNBOEI2                 CUTEst QPNBOEI2.SIF with n = 143, m = 166",QCL,143.0,143.0,,,,,,,diagonal
+QPNSTAIR.qplib.zip,"QPNSTAIR                 CUTEst QPNSTAIR.SIF with n = 467, m = 356",QCL,467.0,467.0,,,,,,,diagonal
+QPTEST.qplib.zip,"QPTEST                   CUTEst QPTEST.SIF with n = 2, m = 2",QCL,2.0,3.0,False,4.5,1.0,15.384615384615385,15.384615384615385,,
+QRECIPE.qplib.zip,"QRECIPE                  CUTEst QRECIPE.SIF with n = 180, m = 91",QCL,180.0,50.0,False,3.3333333333333335,0.1111111111111111,18.75,18.75,,
+QSC205.qplib.zip,"QSC205                   CUTEst QSC205.SIF with n = 203, m = 205",QCL,203.0,21.0,False,10.0,0.054187192118226604,10.317460317460318,10.317460317460318,,
+QSCAGR25.qplib.zip,"QSCAGR25                 CUTEst QSCAGR25.SIF with n = 500, m = 471",QCL,500.0,128.0,False,3.009049773755656,0.056,20.72072072072072,20.72072072072072,,
+QSCAGR7.qplib.zip,"QSCAGR7                  CUTEst QSCAGR7.SIF with n = 140, m = 129",QCL,140.0,25.0,False,4.142857142857142,0.05714285714285714,16.8141592920354,16.8141592920354,,
+QSCFXM1.qplib.zip,"QSCFXM1                  CUTEst QSCFXM1.SIF with n = 457, m = 330",QCL,457.0,733.0,False,0.5555555555555556,0.12253829321663019,19.000404694455685,19.000404694455685,,
+QSCFXM2.qplib.zip,"QSCFXM2                  CUTEst QSCFXM2.SIF with n = 914, m = 660",QCL,914.0,1131.0,False,0.5851063829787234,0.08096280087527352,19.0506900554624,19.0506900554624,,
+QSCFXM3.qplib.zip,"QSCFXM3                  CUTEst QSCFXM3.SIF with n = 1371, m = 990",QCL,1371.0,1221.0,False,0.7317073170731707,0.06491611962071481,20.648443971127676,20.648443971127676,,
+QSCORPIO.qplib.zip,"QSCORPIO                 CUTEst QSCORPIO.SIF with n = 358, m = 388",QCL,358.0,40.0,False,3.3333333333333335,0.061452513966480445,14.788732394366198,14.788732394366198,,
+QSCRS8.qplib.zip,"QSCRS8                   CUTEst QSCRS8.SIF with n = 1169, m = 490",QCL,1169.0,121.0,False,5.0,0.028229255774165955,19.088937093275486,19.088937093275486,,
+QSCSD1.qplib.zip,"QSCSD1                   CUTEst QSCSD1.SIF with n = 760, m = 77",QCL,760.0,745.0,False,0.47619047619047616,0.07105263157894737,18.055555555555557,18.055555555555557,,
+QSCSD6.qplib.zip,"QSCSD6                   CUTEst QSCSD6.SIF with n = 1350, m = 147",QCL,1350.0,1404.0,False,0.47619047619047616,0.07111111111111111,17.902131782945737,17.902131782945737,,
+QSCSD8.qplib.zip,"QSCSD8                   CUTEst QSCSD8.SIF with n = 2750, m = 397",QCL,2750.0,2510.0,False,0.5661881977671451,0.05090909090909091,19.168734491315135,19.168734491315135,,
+QSCTAP1.qplib.zip,"QSCTAP1                  CUTEst QSCTAP1.SIF with n = 480, m = 300",QCL,480.0,153.0,False,2.428571428571429,0.075,23.880597014925375,23.880597014925375,,
+QSCTAP2.qplib.zip,"QSCTAP2                  CUTEst QSCTAP2.SIF with n = 1880, m = 1090",QCL,1880.0,777.0,False,1.5384615384615385,0.075,27.222832052689352,27.222832052689352,,
+QSCTAP3.qplib.zip,"QSCTAP3                  CUTEst QSCTAP3.SIF with n = 2480, m = 1480",QCL,2480.0,1047.0,False,1.5384615384615385,0.075,26.526202052944356,26.526202052944356,,
+QSEBA.qplib.zip,"QSEBA                    CUTEst QSEBA.SIF with n = 1028, m = 515",QCL,1028.0,646.0,False,1.2347560975609757,0.0933852140077821,26.80215941568752,26.80215941568752,,
+QSHARE1B.qplib.zip,"QSHARE1B                 CUTEst QSHARE1B.SIF with n = 225, m = 117",QCL,225.0,39.0,False,3.3333333333333335,0.08,15.909090909090908,15.909090909090908,,
+QSHARE2B.qplib.zip,"QSHARE2B                 CUTEst QSHARE2B.SIF with n = 79, m = 96",QCL,79.0,55.0,False,1.2820512820512822,0.12658227848101267,30.565371024734983,30.565371024734983,,
+QSHELL.qplib.zip,"QSHELL                   CUTEst QSHELL.SIF with n = 1775, m = 536",QCL,1775.0,34790.0,False,0.03937007874015748,0.22816901408450704,2.6765704942987214,2.6765704942987214,,
+QSHIP04L.qplib.zip,"QSHIP04L                 CUTEst QSHIP04L.SIF with n = 2118, m = 402",QCL,2118.0,56.0,False,2.4038461538461537,0.0066100094428706326,22.34762979683973,22.34762979683973,,
+QSHIP04S.qplib.zip,"QSHIP04S                 CUTEst QSHIP04S.SIF with n = 1458, m = 402",QCL,1458.0,56.0,False,2.4038461538461537,0.009602194787379973,22.34762979683973,22.34762979683973,,
+QSHIP08L.qplib.zip,"QSHIP08L                 CUTEst QSHIP08L.SIF with n = 4283, m = 778",QCL,4283.0,34965.0,,,,,,,big
+QSHIP08S.qplib.zip,"QSHIP08S                 CUTEst QSHIP08S.SIF with n = 2387, m = 778",QCL,2387.0,11677.0,False,0.22727272727272727,0.22538751571009635,11.418885079169396,11.418885079169396,,
+QSHIP12L.qplib.zip,"QSHIP12L                 CUTEst QSHIP12L.SIF with n = 5427, m = 1151",QCL,5427.0,62228.0,,,,,,,big
+QSHIP12S.qplib.zip,"QSHIP12S                 CUTEst QSHIP12S.SIF with n = 2763, m = 1151",QCL,2763.0,17403.0,False,0.30303030303030304,0.3771263119797322,13.785981999439077,13.785981999439077,,
+QSIERRA.qplib.zip,"QSIERRA                  CUTEst QSIERRA.SIF with n = 2036, m = 1227",QCL,2036.0,183.0,False,10.0,0.05992141453831041,8.333333333333334,8.333333333333334,,
+QSTAIR.qplib.zip,"QSTAIR                   CUTEst QSTAIR.SIF with n = 467, m = 356",QCL,467.0,1018.0,False,0.47619047619047616,0.14132762312633834,17.830109335576115,17.830109335576115,,
+QSTANDAT.qplib.zip,"QSTANDAT                 CUTEst QSTANDAT.SIF with n = 1075, m = 359",QCL,1075.0,804.0,False,0.7692307692307693,0.1283720930232558,23.68421052631579,23.68421052631579,,
+QUDLIN.qplib.zip,QUDLIN                   CUTEst QUDLIN.SIF with n = 5000,QCB,5000.0,2500.0,,,,,,,big
+QUDLIN_10000.qplib.zip,QUDLIN_10000             CUTEst QUDLIN.SIF with n = 10000,QCB,10000.0,5000.0,,,,,,,big
+RDW2D51F.qplib.zip,"RDW2D51F                 CUTEst RDW2D51F.SIF with n = 132098, m = 65025",QCL,132098.0,657410.0,,,,,,,big
+RDW2D51F_33282_16129.qplib.zip,"RDW2D51F_33282_16129     CUTEst RDW2D51F.SIF with n = 33282, m = 16129",QCL,33282.0,164866.0,,,,,,,big
+RDW2D51U.qplib.zip,"RDW2D51U                 CUTEst RDW2D51U.SIF with n = 132098, m = 65025",QCL,132098.0,657410.0,,,,,,,big
+RDW2D51U_33282_16129.qplib.zip,"RDW2D51U_33282_16129     CUTEst RDW2D51U.SIF with n = 33282, m = 16129",QCL,33282.0,164866.0,,,,,,,big
+RDW2D52B.qplib.zip,"RDW2D52B                 CUTEst RDW2D52B.SIF with n = 132098, m = 65025",QCL,132098.0,657410.0,,,,,,,big
+RDW2D52B_33282_16129.qplib.zip,"RDW2D52B_33282_16129     CUTEst RDW2D52B.SIF with n = 33282, m = 16129",QCL,33282.0,164866.0,,,,,,,big
+RDW2D52F.qplib.zip,"RDW2D52F                 CUTEst RDW2D52F.SIF with n = 132098, m = 65025",QCL,132098.0,657410.0,,,,,,,big
+RDW2D52F_33282_16129.qplib.zip,"RDW2D52F_33282_16129     CUTEst RDW2D52F.SIF with n = 33282, m = 16129",QCL,33282.0,164866.0,,,,,,,big
+RDW2D52U.qplib.zip,"RDW2D52U                 CUTEst RDW2D52U.SIF with n = 132098, m = 65025",QCL,132098.0,657410.0,,,,,,,big
+RDW2D52U_33282_16129.qplib.zip,"RDW2D52U_33282_16129     CUTEst RDW2D52U.SIF with n = 33282, m = 16129",QCL,33282.0,164866.0,,,,,,,big
+S268.qplib.zip,"S268                     CUTEst S268.SIF with n = 5, m = 5",QCL,5.0,15.0,False,0.43776502868545775,1.0,20.74993646564139,20.74993646564139,,
+S316-322.qplib.zip,"S316-322                 CUTEst S316-322.SIF with n = 2, m = 1",QCQ,2.0,2.0,,,,,,,diagonal
+SIM2BQP.qplib.zip,SIM2BQP                  CUTEst SIM2BQP.SIF with n = 2,QCB,2.0,3.0,False,3.5,1.0,18.181818181818183,18.181818181818183,,
+SIMBQP.qplib.zip,SIMBQP                   CUTEst SIMBQP.SIF with n = 2,QCB,2.0,3.0,False,3.5,1.0,18.181818181818183,18.181818181818183,,
+SOSQP1.qplib.zip,"SOSQP1                   CUTEst SOSQP1.SIF with n = 5000, m = 2501",QCL,5000.0,2500.0,,,,,,,big
+SOSQP1_100000_50001.qplib.zip,"SOSQP1_100000_50001      CUTEst SOSQP1.SIF with n = 100000, m = 50001",QCL,100000.0,50000.0,,,,,,,big
+SOSQP1_10000_5001.qplib.zip,"SOSQP1_10000_5001        CUTEst SOSQP1.SIF with n = 10000, m = 5001",QCL,10000.0,5000.0,,,,,,,big
+SOSQP1_20000_10001.qplib.zip,"SOSQP1_20000_10001       CUTEst SOSQP1.SIF with n = 20000, m = 10001",QCL,20000.0,10000.0,,,,,,,big
+SOSQP2.qplib.zip,"SOSQP2                   CUTEst SOSQP2.SIF with n = 5000, m = 2501",QCL,5000.0,2500.0,,,,,,,big
+SOSQP2_100000_50001.qplib.zip,"SOSQP2_100000_50001      CUTEst SOSQP2.SIF with n = 100000, m = 50001",QCL,100000.0,50000.0,,,,,,,big
+SOSQP2_10000_5001.qplib.zip,"SOSQP2_10000_5001        CUTEst SOSQP2.SIF with n = 10000, m = 5001",QCL,10000.0,5000.0,,,,,,,big
+SOSQP2_20000_10001.qplib.zip,"SOSQP2_20000_10001       CUTEst SOSQP2.SIF with n = 20000, m = 10001",QCL,20000.0,10000.0,,,,,,,big
+STADAT1.qplib.zip,"STADAT1                  CUTEst STADAT1.SIF with n = 2001, m = 3999",QCL,2001.0,2000.0,,,,,,,diagonal
+STADAT2.qplib.zip,"STADAT2                  CUTEst STADAT2.SIF with n = 2001, m = 3999",QCL,2001.0,2000.0,,,,,,,diagonal
+STADAT3.qplib.zip,"STADAT3                  CUTEst STADAT3.SIF with n = 4001, m = 7999",QCL,4001.0,4000.0,,,,,,,big
+STATIC3.qplib.zip,"STATIC3                  CUTEst STATIC3.SIF with n = 434, m = 96",QCL,434.0,862.0,True,0.7279519161016321,0.5345622119815668,20.831979848558056,20.594845168487144,,
+STCQP1.qplib.zip,"STCQP1                   CUTEst STCQP1.SIF with n = 8193, m = 4095",QCL,8193.0,57333.0,,,,,,,big
+STCQP1_16385_8190.qplib.zip,"STCQP1_16385_8190        CUTEst STCQP1.SIF with n = 16385, m = 8190",QCL,16385.0,122855.0,,,,,,,big
+STCQP1_32769_16380.qplib.zip,"STCQP1_32769_16380       CUTEst STCQP1.SIF with n = 32769, m = 16380",QCL,32769.0,262089.0,,,,,,,big
+STCQP1_65537_32768.qplib.zip,"STCQP1_65537_32768       CUTEst STCQP1.SIF with n = 65537, m = 32768",QCL,65537.0,557057.0,,,,,,,big
+STCQP2.qplib.zip,"STCQP2                   CUTEst STCQP2.SIF with n = 8193, m = 4095",QCL,8193.0,57333.0,,,,,,,big
+STCQP2_16385_8190.qplib.zip,"STCQP2_16385_8190        CUTEst STCQP2.SIF with n = 16385, m = 8190",QCL,16385.0,122855.0,,,,,,,big
+STCQP2_32769_16380.qplib.zip,"STCQP2_32769_16380       CUTEst STCQP2.SIF with n = 32769, m = 16380",QCL,32769.0,262089.0,,,,,,,big
+STCQP2_65537_32768.qplib.zip,"STCQP2_65537_32768       CUTEst STCQP2.SIF with n = 65537, m = 32768",QCL,65537.0,557057.0,,,,,,,big
+STEENBRA.qplib.zip,"STEENBRA                 CUTEst STEENBRA.SIF with n = 432, m = 108",QCL,432.0,2808.0,False,0.09090909090909091,1.0,4.347826086956519,4.347826086956519,,
+STNQP1.qplib.zip,"STNQP1                   CUTEst STNQP1.SIF with n = 8193, m = 4095",QCL,8193.0,56703.0,,,,,,,big
+STNQP1_16385_8190.qplib.zip,"STNQP1_16385_8190        CUTEst STNQP1.SIF with n = 16385, m = 8190",QCL,16385.0,121685.0,,,,,,,big
+STNQP1_32769_16380.qplib.zip,"STNQP1_32769_16380       CUTEst STNQP1.SIF with n = 32769, m = 16380",QCL,32769.0,259905.0,,,,,,,big
+STNQP1_65537_32768.qplib.zip,"STNQP1_65537_32768       CUTEst STNQP1.SIF with n = 65537, m = 32768",QCL,65537.0,552961.0,,,,,,,big
+STNQP2.qplib.zip,"STNQP2                   CUTEst STNQP2.SIF with n = 8193, m = 4095",QCL,8193.0,56703.0,,,,,,,big
+STNQP2_16385_8190.qplib.zip,"STNQP2_16385_8190        CUTEst STNQP2.SIF with n = 16385, m = 8190",QCL,16385.0,121685.0,,,,,,,big
+STNQP2_32769_16380.qplib.zip,"STNQP2_32769_16380       CUTEst STNQP2.SIF with n = 32769, m = 16380",QCL,32769.0,259905.0,,,,,,,big
+STNQP2_65537_32768.qplib.zip,"STNQP2_65537_32768       CUTEst STNQP2.SIF with n = 65537, m = 32768",QCL,65537.0,552961.0,,,,,,,big
+TABLE1.qplib.zip,"TABLE1                   CUTEst TABLE1.SIF with n = 1584, m = 510",QCL,1584.0,1584.0,,,,,,,diagonal
+TABLE3.qplib.zip,"TABLE3                   CUTEst TABLE3.SIF with n = 4992, m = 2464",QCL,4992.0,4992.0,,,,,,,big
+TABLE4.qplib.zip,"TABLE4                   CUTEst TABLE4.SIF with n = 4992, m = 2464",QCL,4992.0,4992.0,,,,,,,big
+TABLE5.qplib.zip,"TABLE5                   CUTEst TABLE5.SIF with n = 4992, m = 2464",QCL,4992.0,4992.0,,,,,,,big
+TABLE6.qplib.zip,"TABLE6                   CUTEst TABLE6.SIF with n = 1584, m = 510",QCL,1584.0,1584.0,,,,,,,diagonal
+TABLE7.qplib.zip,"TABLE7                   CUTEst TABLE7.SIF with n = 624, m = 230",QCL,624.0,624.0,,,,,,,diagonal
+TABLE8.qplib.zip,"TABLE8                   CUTEst TABLE8.SIF with n = 1271, m = 72",QCL,1271.0,1271.0,,,,,,,diagonal
+TAME.qplib.zip,"TAME                     CUTEst TAME.SIF with n = 2, m = 1",QCL,2.0,3.0,False,1.0,1.0,33.333333333333336,33.333333333333336,,
+TARGUS.qplib.zip,"TARGUS                   CUTEst TARGUS.SIF with n = 162, m = 63",QCL,162.0,162.0,,,,,,,diagonal
+TORSION1.qplib.zip,TORSION1                 CUTEst TORSION1.SIF with n = 5476,QCB,5476.0,15984.0,,,,,,,big
+TORSION1_10000.qplib.zip,TORSION1_10000           CUTEst TORSION1.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+TORSION1_14884.qplib.zip,TORSION1_14884           CUTEst TORSION1.SIF with n = 14884,QCB,14884.0,43920.0,,,,,,,big
+TORSION2.qplib.zip,TORSION2                 CUTEst TORSION2.SIF with n = 5476,QCB,5476.0,15984.0,,,,,,,big
+TORSION2_10000.qplib.zip,TORSION2_10000           CUTEst TORSION2.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+TORSION2_14884.qplib.zip,TORSION2_14884           CUTEst TORSION2.SIF with n = 14884,QCB,14884.0,43920.0,,,,,,,big
+TORSION3.qplib.zip,TORSION3                 CUTEst TORSION3.SIF with n = 5476,QCB,5476.0,15984.0,,,,,,,big
+TORSION3_10000.qplib.zip,TORSION3_10000           CUTEst TORSION3.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+TORSION3_14884.qplib.zip,TORSION3_14884           CUTEst TORSION3.SIF with n = 14884,QCB,14884.0,43920.0,,,,,,,big
+TORSION4.qplib.zip,TORSION4                 CUTEst TORSION4.SIF with n = 5476,QCB,5476.0,15984.0,,,,,,,big
+TORSION4_10000.qplib.zip,TORSION4_10000           CUTEst TORSION4.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+TORSION4_14884.qplib.zip,TORSION4_14884           CUTEst TORSION4.SIF with n = 14884,QCB,14884.0,43920.0,,,,,,,big
+TORSION5.qplib.zip,TORSION5                 CUTEst TORSION5.SIF with n = 5476,QCB,5476.0,15984.0,,,,,,,big
+TORSION5_10000.qplib.zip,TORSION5_10000           CUTEst TORSION5.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+TORSION5_14884.qplib.zip,TORSION5_14884           CUTEst TORSION5.SIF with n = 14884,QCB,14884.0,43920.0,,,,,,,big
+TORSION6.qplib.zip,TORSION6                 CUTEst TORSION6.SIF with n = 5476,QCB,5476.0,15984.0,,,,,,,big
+TORSION6_10000.qplib.zip,TORSION6_10000           CUTEst TORSION6.SIF with n = 10000,QCB,10000.0,29400.0,,,,,,,big
+TORSION6_14884.qplib.zip,TORSION6_14884           CUTEst TORSION6.SIF with n = 14884,QCB,14884.0,43920.0,,,,,,,big
+TORSIONA.qplib.zip,TORSIONA                 CUTEst TORSIONA.SIF with n = 5476,QCB,5476.0,16280.0,,,,,,,big
+TORSIONA_10000.qplib.zip,TORSIONA_10000           CUTEst TORSIONA.SIF with n = 10000,QCB,10000.0,29800.0,,,,,,,big
+TORSIONA_14884.qplib.zip,TORSIONA_14884           CUTEst TORSIONA.SIF with n = 14884,QCB,14884.0,44408.0,,,,,,,big
+TORSIONB.qplib.zip,TORSIONB                 CUTEst TORSIONB.SIF with n = 5476,QCB,5476.0,16280.0,,,,,,,big
+TORSIONB_10000.qplib.zip,TORSIONB_10000           CUTEst TORSIONB.SIF with n = 10000,QCB,10000.0,29800.0,,,,,,,big
+TORSIONB_14884.qplib.zip,TORSIONB_14884           CUTEst TORSIONB.SIF with n = 14884,QCB,14884.0,44408.0,,,,,,,big
+TORSIONC.qplib.zip,TORSIONC                 CUTEst TORSIONC.SIF with n = 5476,QCB,5476.0,16280.0,,,,,,,big
+TORSIONC_10000.qplib.zip,TORSIONC_10000           CUTEst TORSIONC.SIF with n = 10000,QCB,10000.0,29800.0,,,,,,,big
+TORSIONC_14884.qplib.zip,TORSIONC_14884           CUTEst TORSIONC.SIF with n = 14884,QCB,14884.0,44408.0,,,,,,,big
+TORSIOND.qplib.zip,TORSIOND                 CUTEst TORSIOND.SIF with n = 5476,QCB,5476.0,16280.0,,,,,,,big
+TORSIOND_10000.qplib.zip,TORSIOND_10000           CUTEst TORSIOND.SIF with n = 10000,QCB,10000.0,29800.0,,,,,,,big
+TORSIOND_14884.qplib.zip,TORSIOND_14884           CUTEst TORSIOND.SIF with n = 14884,QCB,14884.0,44408.0,,,,,,,big
+TORSIONE.qplib.zip,TORSIONE                 CUTEst TORSIONE.SIF with n = 5476,QCB,5476.0,16280.0,,,,,,,big
+TORSIONE_10000.qplib.zip,TORSIONE_10000           CUTEst TORSIONE.SIF with n = 10000,QCB,10000.0,29800.0,,,,,,,big
+TORSIONE_14884.qplib.zip,TORSIONE_14884           CUTEst TORSIONE.SIF with n = 14884,QCB,14884.0,44408.0,,,,,,,big
+TORSIONF.qplib.zip,TORSIONF                 CUTEst TORSIONF.SIF with n = 5476,QCB,5476.0,16280.0,,,,,,,big
+TORSIONF_10000.qplib.zip,TORSIONF_10000           CUTEst TORSIONF.SIF with n = 10000,QCB,10000.0,29800.0,,,,,,,big
+TORSIONF_14884.qplib.zip,TORSIONF_14884           CUTEst TORSIONF.SIF with n = 14884,QCB,14884.0,44408.0,,,,,,,big
+TOYSARAH.qplib.zip,"TOYSARAH                 CUTEst TOYSARAH.SIF with n = 2890, m = 1649",QCL,2890.0,2890.0,,,,,,,diagonal
+TRAINF.qplib.zip,"TRAINF                   CUTEst TRAINF.SIF with n = 4008, m = 2002",QCQ,4008.0,1000.0,,,,,,,big
+TRAINF_20008_10002.qplib.zip,"TRAINF_20008_10002       CUTEst TRAINF.SIF with n = 20008, m = 10002",QCQ,20008.0,5000.0,,,,,,,big
+TRAINF_40008_20002.qplib.zip,"TRAINF_40008_20002       CUTEst TRAINF.SIF with n = 40008, m = 20002",QCQ,40008.0,10000.0,,,,,,,big
+TRY-B.qplib.zip,"TRY-B                    CUTEst TRY-B.SIF with n = 2, m = 1",QCQ,2.0,1.0,,,,,,,diagonal
+TWO5IN6.qplib.zip,"TWO5IN6                  CUTEst TWO5IN6.SIF with n = 5681, m = 9629",QCL,5681.0,5681.0,,,,,,,big
+TWOD.qplib.zip,"TWOD                     CUTEst TWOD.SIF with n = 70521, m = 67080",QCL,70521.0,3202.0,,,,,,,big
+TWOD_1009801_989604.qplib.zip,"TWOD_1009801_989604      CUTEst TWOD.SIF with n = 1009801, m = 989604",QCL,1009801.0,19604.0,,,,,,,big
+TWOD_518241_505284.qplib.zip,"TWOD_518241_505284       CUTEst TWOD.SIF with n = 518241, m = 505284",QCL,518241.0,12484.0,,,,,,,big
+UBH1.qplib.zip,"UBH1                     CUTEst UBH1.SIF with n = 9009, m = 6000",QCL,9009.0,3003.0,,,,,,,big
+UBH1_18009_12000.qplib.zip,"UBH1_18009_12000         CUTEst UBH1.SIF with n = 18009, m = 12000",QCL,18009.0,6003.0,,,,,,,big
+UBH1_45009_30000.qplib.zip,"UBH1_45009_30000         CUTEst UBH1.SIF with n = 45009, m = 30000",QCL,45009.0,15003.0,,,,,,,big
+VALUES.qplib.zip,"VALUES                   CUTEst VALUES.SIF with n = 202, m = 1",QCL,202.0,3822.0,True,0.10148167301874285,1.0,4.9582455924672395,4.9582455924672395,,
+WALL10.qplib.zip,WALL10                   CUTEst WALL10.SIF with n = 1461,QCB,1461.0,13263.0,False,0.4784688988419832,1.0,18.27067499796522,18.27067499796522,,
+WALL100.qplib.zip,WALL100                  CUTEst WALL100.SIF with n = 149624,QCB,149624.0,1446475.0,,,,,,,big
+WALL20.qplib.zip,WALL20                   CUTEst WALL20.SIF with n = 5924,QCB,5924.0,55715.0,,,,,,,big
+WALL50.qplib.zip,WALL50                   CUTEst WALL50.SIF with n = 37311,QCB,37311.0,358243.0,,,,,,,big
+YAO.qplib.zip,"YAO                      CUTEst YAO.SIF with n = 2002, m = 2000",QCL,2002.0,2002.0,,,,,,,diagonal
+YAO_2003_2000.qplib.zip,"YAO_2003_2000            CUTEst YAO.SIF with n = 2003, m = 2000",QCL,2003.0,2003.0,,,,,,,diagonal
+YAO_2004_2000.qplib.zip,"YAO_2004_2000            CUTEst YAO.SIF with n = 2004, m = 2000",QCL,2004.0,2004.0,,,,,,,diagonal
+ZECEVIC2.qplib.zip,"ZECEVIC2                 CUTEst ZECEVIC2.SIF with n = 2, m = 2",QCL,2.0,1.0,,,,,,,diagonal
+ZECEVIC3.qplib.zip,"ZECEVIC3                 CUTEst ZECEVIC3.SIF with n = 2, m = 2",QCQ,2.0,2.0,,,,,,,diagonal
+ZECEVIC4.qplib.zip,"ZECEVIC4                 CUTEst ZECEVIC4.SIF with n = 2, m = 2",QCQ,2.0,2.0,,,,,,,diagonal

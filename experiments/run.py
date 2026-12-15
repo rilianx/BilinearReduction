@@ -157,6 +157,21 @@ def task_lpfree(args):
     return row
 
 
+def task_bnb(args):
+    """Moore-Skelboe B&B on random nonconvex QPs, box [-1,1]^n, c ~ U[-1,1]."""
+    import bnb
+    group, dens, dsign, dscale, n, k, tlim = args
+    rng = np.random.default_rng(seed_of('bnb', group, n, k))
+    Q, _, _ = B.make_instance(n, dens, dsign, dscale, rng, diag_mode=diag_mode(group))
+    c = rng.uniform(-1, 1, n); lo, hi = -np.ones(n), np.ones(n)
+    row = dict(group=group, n=n, k=k, nonconvex=bool(np.linalg.eigvalsh(Q).min() < -1e-9))
+    for mode in ('std', 'greedy_root', 'greedy'):
+        r = bnb.solve(Q, c, lo, hi, mode=mode, eps_abs=1e-4, eps_rel=1e-4, max_iter=10**6, time_limit=tlim)
+        for key, v in r.items():
+            row[f'{mode}_{key}'] = v
+    return row
+
+
 def task_check(args):
     n, dens, dsign, k, libpath = args
     rng = np.random.default_rng(seed_of('check', n, dens, dsign, k))
@@ -197,7 +212,7 @@ def run(tasks, fn, out, key, workers):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('suite', choices=['check', 'old', 'small', 'large', 'wide', 'lpfree'])
+    ap.add_argument('suite', choices=['check', 'old', 'small', 'large', 'wide', 'lpfree', 'bnb'])
     ap.add_argument('--out', required=True)
     ap.add_argument('--workers', type=int, default=2)
     ap.add_argument('--instances', type=int, default=100)
@@ -238,6 +253,12 @@ def main():
         tasks = [((g, d, s, c, n, k), lambda t: (t[0], t[4], t[5]))
                  for g, d, s, c in groups for n in sizes for k in range(a.instances)]
         run(tasks, task_lpfree, a.out, ['group', 'n', 'k'], a.workers)
+    elif a.suite == 'bnb':
+        sizes = [int(s) for s in (a.sizes or '4,6,8,10,12').split(',')]
+        groups = [g for g in GROUPS if g[0] in ('rho0.5_pos_normal', 'rho0.5_mix_normal', 'rho0.5_pos_row', 'rho0.5_mix_row')]
+        tasks = [((g, d, s, c, n, k, a.tlim), lambda t: (t[0], t[4], t[5]))
+                 for g, d, s, c in groups for n in sizes for k in range(a.instances)]
+        run(tasks, task_bnb, a.out, ['group', 'n', 'k'], a.workers)
     elif a.suite == 'check':
         tasks = [((n, d, s, k, a.af2lib), lambda t: (t[0], t[1], t[2], t[3]))
                  for n in (3, 5, 10, 20) for d in (0.2, 0.5, 0.9) for s in ('+', '+-') for k in range(10)]
