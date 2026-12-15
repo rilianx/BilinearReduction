@@ -26,12 +26,14 @@ from scipy.optimize import linprog
 # Instance generators
 # ----------------------------------------------------------------------------
 def make_instance(n, density, diag_sign, diag_scale, rng,
-                  center_range=(-10.0, 10.0), width_range=(0.1, 0.2)):
+                  center_range=(-10.0, 10.0), width_range=(0.1, 0.2), diag_mode='abs'):
     """Corrected generator (revision 1). Every call draws a NEW matrix.
 
     Off-diagonal entries are nonzero with probability `density`, uniform in [-1, 1].
     |Q_ii| ~ U[0, diag_scale]; sign +1 if diag_sign == '+', random +-1 if '+-'.
     Interval centers ~ U[center_range], widths ~ U[width_range].
+    diag_mode='row': |Q_ii| ~ U[0, diag_scale * sum_{j!=i} |Q_ij|] (budget scales with
+    the bilinear mass of the row, so that it does not vanish relatively as n grows).
     """
     Q = np.zeros((n, n))
     iu = np.triu_indices(n, 1)
@@ -39,7 +41,10 @@ def make_instance(n, density, diag_sign, diag_scale, rng,
     vals = rng.uniform(-1.0, 1.0, len(iu[0])) * mask
     Q[iu] = vals
     Q = Q + Q.T
-    d = rng.uniform(0.0, diag_scale, n)
+    if diag_mode == 'row':
+        d = rng.uniform(0.0, 1.0, n) * diag_scale * np.abs(Q).sum(1)
+    else:
+        d = rng.uniform(0.0, diag_scale, n)
     if diag_sign == '+-':
         d = d * rng.choice([-1.0, 1.0], n)
     Q[np.diag_indices(n)] = d

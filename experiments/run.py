@@ -32,7 +32,13 @@ GROUPS = [
     ('rho0.5_mix_normal', 0.5, '+-', 1.0),
     ('rho0.5_pos_strong', 0.5, '+', 2.0),
     ('rho0.5_pos_weak',   0.5, '+', 0.5),
+    ('rho0.5_pos_row',    0.5, '+', 1.0),   # |Q_ii| ~ U[0, sum_j |Q_ij|]
+    ('rho0.5_mix_row',    0.5, '+-', 1.0),
 ]
+
+
+def diag_mode(group):
+    return 'row' if group.endswith('_row') else 'abs'
 
 
 def seed_of(*parts):
@@ -88,7 +94,7 @@ def exact_ranges(Q, m, w, tlim):
 def task_small(args):
     group, dens, dsign, dscale, n, k, tlim = args
     rng = np.random.default_rng(seed_of('small', group, n, k))
-    Q, m, w = B.make_instance(n, dens, dsign, dscale, rng)
+    Q, m, w = B.make_instance(n, dens, dsign, dscale, rng, diag_mode=diag_mode(group))
     row = dict(suite='small', group=group, density=dens, diag_sign=dsign, diag_scale=dscale, n=n, k=k)
     row.update(all_methods(Q, m, w))
     row.update(exact_ranges(Q, m, w, tlim))
@@ -125,7 +131,7 @@ def task_old(args):
 def task_large(args):
     group, dens, dsign, dscale, n, k = args
     rng = np.random.default_rng(seed_of('large', group, n, k))
-    Q, m, w = B.make_instance(n, dens, dsign, dscale, rng)
+    Q, m, w = B.make_instance(n, dens, dsign, dscale, rng, diag_mode=diag_mode(group))
     row = dict(suite='large', group=group, density=dens, diag_sign=dsign, diag_scale=dscale, n=n, k=k)
     row.update(all_methods(Q, m, w, timing=True))
     return row
@@ -192,7 +198,8 @@ def main():
     elif a.suite == 'large':
         sizes = [int(s) for s in (a.sizes or '50,100,200,500,1000').split(',')]
         groups = [g for g in GROUPS if g[0] in ('rho0.5_pos_normal', 'rho0.2_pos_normal',
-                                                 'rho0.9_pos_normal', 'rho0.5_mix_normal')]
+                                                 'rho0.9_pos_normal', 'rho0.5_mix_normal',
+                                                 'rho0.5_pos_row', 'rho0.5_mix_row')]
         tasks = [((g, d, s, c, n, k), lambda t: (t[0], t[4], t[5]))
                  for g, d, s, c in groups for n in sizes for k in range(a.instances)]
         run(tasks, task_large, a.out, ['group', 'n', 'k'], a.workers)
