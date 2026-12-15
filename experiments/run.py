@@ -91,11 +91,12 @@ def exact_ranges(Q, m, w, tlim):
 
 
 # --------------------------------------------------------------------- tasks
-def task_small(args):
+def task_small(args, suite='small', centers=(-10.0, 10.0), widths=(0.1, 0.2)):
     group, dens, dsign, dscale, n, k, tlim = args
-    rng = np.random.default_rng(seed_of('small', group, n, k))
-    Q, m, w = B.make_instance(n, dens, dsign, dscale, rng, diag_mode=diag_mode(group))
-    row = dict(suite='small', group=group, density=dens, diag_sign=dsign, diag_scale=dscale, n=n, k=k)
+    rng = np.random.default_rng(seed_of(suite, group, n, k))
+    Q, m, w = B.make_instance(n, dens, dsign, dscale, rng, center_range=centers, width_range=widths,
+                              diag_mode=diag_mode(group))
+    row = dict(suite=suite, group=group, density=dens, diag_sign=dsign, diag_scale=dscale, n=n, k=k)
     row.update(all_methods(Q, m, w))
     row.update(exact_ranges(Q, m, w, tlim))
     return row
@@ -110,6 +111,11 @@ OLD = [
     ('rho0.5_pos_strong', dict(density=0.5, diag_pos_ratio=1.0, max_diag=4.0), (-10, 10), 10),
     ('rho0.5_pos_weak',   dict(density=0.5, diag_pos_ratio=1.0, max_diag=0.5), (-10, 10), 10),
 ]
+
+
+def task_wide(args):
+    """Boxes near a stationary region: centers in [-1, 1], widths in [0.5, 2]."""
+    return task_small(args, suite='wide', centers=(-1.0, 1.0), widths=(0.5, 2.0))
 
 
 def task_old(args):
@@ -177,7 +183,7 @@ def run(tasks, fn, out, key, workers):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('suite', choices=['check', 'old', 'small', 'large'])
+    ap.add_argument('suite', choices=['check', 'old', 'small', 'large', 'wide'])
     ap.add_argument('--out', required=True)
     ap.add_argument('--workers', type=int, default=2)
     ap.add_argument('--instances', type=int, default=100)
@@ -190,6 +196,12 @@ def main():
         tasks = [((g, d, s, c, n, k, a.tlim), lambda t: (t[0], t[4], t[5]))
                  for g, d, s, c in GROUPS for n in sizes for k in range(a.instances)]
         run(tasks, task_small, a.out, ['group', 'n', 'k'], a.workers)
+    elif a.suite == 'wide':
+        sizes = [int(s) for s in (a.sizes or '3,5,10,15').split(',')]
+        groups = [g for g in GROUPS if g[0] in ('rho0.5_pos_normal', 'rho0.5_mix_normal', 'rho0.5_pos_row')]
+        tasks = [((g, d, s, c, n, k, a.tlim), lambda t: (t[0], t[4], t[5]))
+                 for g, d, s, c in groups for n in sizes for k in range(a.instances)]
+        run(tasks, task_wide, a.out, ['group', 'n', 'k'], a.workers)
     elif a.suite == 'old':
         sizes = [int(s) for s in (a.sizes or '3,5,10').split(',')]
         tasks = [((g, kw, vr, n, k, a.tlim), lambda t: (t[0], t[3], t[4]))
