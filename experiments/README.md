@@ -10,6 +10,12 @@ and the exact ranges computed with SCIP (`pyscipopt`).
     python run.py old   --out results/old_generator.csv
     python run.py small --out results/small.csv
     python run.py large --out results/large.csv --instances 30
+    python run.py wide  --out results/wide.csv               # boxes near a stationary region
+    OMP_NUM_THREADS=1 python run.py large --out results/timing_single_thread.csv --groups rho0.5_pos_normal --workers 1
+    python analyze.py results tables                          # LaTeX tables of Section 6
+
+Instance counts used in the paper: small n<=10: 100; n=15: 100 (row-scaled: >=30);
+n=20: 10 (time limit 120 s); large: 30; wide: 100 (n<=10), 30 (n=15).
 
 Each instance has its own seed; suites are resumable.
 
