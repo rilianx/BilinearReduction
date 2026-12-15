@@ -46,10 +46,10 @@ def fmt(x, d=2):
     return '--' if pd.isna(x) else f'{x:.{d}f}'
 
 
-def table_error(df, sizes, path):
+def table_error(df, sizes, path, groups=None):
     lines = []
     prev = None
-    for g in GROUP_LABEL:
+    for g in (groups or GROUP_LABEL):
         for n in sizes:
             d = df[(df.group == g) & (df.n == n)]
             if d.empty:
@@ -93,13 +93,13 @@ def table_wide(df, sizes, path):
     open(path, 'w').write('\n'.join(lines) + '\n')
 
 
-def table_bnb(res, path):
+def table_bnb(res, path, sizes=None):
     D = pd.read_csv(os.path.join(res, 'bnb.csv'))
     ok = {m: D[f'{m}_status'] == 'optimal' for m in ('std', 'greedy_root', 'greedy')}
     gm = lambda x: float(np.exp(np.log(x).mean())) if len(x) else np.nan
     lines, prev = [], None
     for g in ['rho0.5_pos_normal', 'rho0.5_mix_normal', 'rho0.5_pos_row', 'rho0.5_mix_row']:
-        for n in sorted(D.n.unique()):
+        for n in (sizes or sorted(D.n.unique())):
             d = D[(D.group == g) & (D.n == n)]
             if d.empty:
                 continue
@@ -126,6 +126,9 @@ def main(res, out):
     table_wide(wide, [5, 10, 15], os.path.join(out, 'table_wide.tex'))
     if os.path.exists(os.path.join(res, 'bnb.csv')):
         table_bnb(res, os.path.join(out, 'table_bnb.tex'))
+        table_bnb(res, os.path.join(out, 'table_bnb_short.tex'), sizes=[4, 8, 12])
+    table_error(small, [5, 10, 20], os.path.join(out, 'table_error_short.tex'),
+                groups=['rho0.5_pos_normal', 'rho0.5_mix_normal', 'rho0.5_pos_row', 'rho0.5_mix_row'])
     # summary used in the text
     s = small.groupby(['group', 'n']).agg(
         N=('k', 'size'), std=('r_std', 'mean'), greedy=('r_greedy', 'mean'), lp=('r_lp_restr', 'mean'),
