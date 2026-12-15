@@ -143,6 +143,20 @@ def task_large(args):
     return row
 
 
+def task_lpfree(args):
+    """LP-free (and Greedy, LP) on the same instances as the large suite, with timings."""
+    group, dens, dsign, dscale, n, k = args
+    rng = np.random.default_rng(seed_of('large', group, n, k))
+    Q, m, w = B.make_instance(n, dens, dsign, dscale, rng, diag_mode=diag_mode(group))
+    row = dict(suite='lpfree', group=group, n=n, k=k, E_std=B.af2_error(Q, w))
+    t0 = time.perf_counter(); Qr, blocks = B.greedy_reduction(Q, w); row['t_greedy'] = time.perf_counter() - t0
+    row['E_greedy'] = B.af2_error(Qr, w, blocks)
+    t0 = time.perf_counter(); row['E_lp_restr'] = B.lp_restricted(Q, w); row['t_lp_restr'] = time.perf_counter() - t0
+    t0 = time.perf_counter(); row['E_lp_unres'] = B.lp_unrestricted(Q, w); row['t_lp_unres'] = time.perf_counter() - t0
+    row['nnz_offdiag'] = int(np.count_nonzero(np.triu(Q, 1)))
+    return row
+
+
 def task_check(args):
     n, dens, dsign, k, libpath = args
     rng = np.random.default_rng(seed_of('check', n, dens, dsign, k))
@@ -183,7 +197,7 @@ def run(tasks, fn, out, key, workers):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('suite', choices=['check', 'old', 'small', 'large', 'wide'])
+    ap.add_argument('suite', choices=['check', 'old', 'small', 'large', 'wide', 'lpfree'])
     ap.add_argument('--out', required=True)
     ap.add_argument('--workers', type=int, default=2)
     ap.add_argument('--instances', type=int, default=100)
@@ -218,6 +232,12 @@ def main():
         tasks = [((g, d, s, c, n, k), lambda t: (t[0], t[4], t[5]))
                  for g, d, s, c in groups for n in sizes for k in range(a.instances)]
         run(tasks, task_large, a.out, ['group', 'n', 'k'], a.workers)
+    elif a.suite == 'lpfree':
+        sizes = [int(s) for s in (a.sizes or '200').split(',')]
+        groups = [g for g in GROUPS if g[0] in (a.groups or 'rho0.5_pos_row,rho0.5_mix_row,rho0.5_pos_normal').split(',')]
+        tasks = [((g, d, s, c, n, k), lambda t: (t[0], t[4], t[5]))
+                 for g, d, s, c in groups for n in sizes for k in range(a.instances)]
+        run(tasks, task_lpfree, a.out, ['group', 'n', 'k'], a.workers)
     elif a.suite == 'check':
         tasks = [((n, d, s, k, a.af2lib), lambda t: (t[0], t[1], t[2], t[3]))
                  for n in (3, 5, 10, 20) for d in (0.2, 0.5, 0.9) for s in ('+', '+-') for k in range(10)]

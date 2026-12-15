@@ -12,6 +12,7 @@ and the exact ranges computed with SCIP (`pyscipopt`).
     python run.py large --out results/large.csv --instances 30
     python run.py wide  --out results/wide.csv               # boxes near a stationary region
     OMP_NUM_THREADS=1 python run.py large --out results/timing_single_thread.csv --groups rho0.5_pos_normal --workers 1
+    python run.py lpfree --out results/lpfree.csv --sizes 200,500,1000   # LP-free at large n (30/10/2 instances)
     python analyze.py results tables                          # LaTeX tables of Section 6
 
 Instance counts used in the paper: small n<=10: 100; n=15: 100 (row-scaled: >=30);
