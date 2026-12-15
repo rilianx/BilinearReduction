@@ -190,6 +190,7 @@ def main():
     ap.add_argument('--tlim', type=float, default=60.0)
     ap.add_argument('--sizes', type=str, default=None)
     ap.add_argument('--af2lib', type=str, default='')
+    ap.add_argument('--groups', type=str, default=None, help='comma-separated subset of groups (large suite)')
     a = ap.parse_args()
     if a.suite == 'small':
         sizes = [int(s) for s in (a.sizes or '3,5,10,15,20').split(',')]
@@ -212,6 +213,8 @@ def main():
         groups = [g for g in GROUPS if g[0] in ('rho0.5_pos_normal', 'rho0.2_pos_normal',
                                                  'rho0.9_pos_normal', 'rho0.5_mix_normal',
                                                  'rho0.5_pos_row', 'rho0.5_mix_row')]
+        if a.groups:
+            groups = [g for g in groups if g[0] in a.groups.split(',')]
         tasks = [((g, d, s, c, n, k), lambda t: (t[0], t[4], t[5]))
                  for g, d, s, c in groups for n in sizes for k in range(a.instances)]
         run(tasks, task_large, a.out, ['group', 'n', 'k'], a.workers)
