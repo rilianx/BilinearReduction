@@ -8,7 +8,8 @@ import bilred as B, ibex_bch as W
 from ibex_bnb import solve
 
 def main():
-    args = sys.argv[1:]; tlim = 60.0
+    args = sys.argv[1:]; tlim = 60.0; artonly = '--artonly' in args
+    if artonly: args.remove('--artonly')
     if '--tlim' in args:
         i = args.index('--tlim'); tlim = float(args[i + 1]); del args[i:i + 2]
     out, files = args[0], args[1:]
@@ -23,11 +24,15 @@ def main():
         E0 = B.af2_error(Q, hi - lo); _, bl = B.greedy_reduction(Q, hi - lo)
         row = dict(inst=name, n=n, tlim=tlim, n_blocks=len(bl),
                    err_red=100 * sum(b.alpha * (hi[b.i] - lo[b.i]) * (hi[b.j] - lo[b.j]) / 2 for b in bl) / E0)
-        for mode in ('std', 'greedy'):
-            p = os.path.join(tmp, f'{mode}.bch'); W.write_bch(p, Q, c, lo, hi, mode)
-            row.update({f'{mode}_{k}': x for k, x in solve(p, 'splus', 1e-6, tlim).items()})
+        ps, pg = os.path.join(tmp, 'std.bch'), os.path.join(tmp, 'greedy.bch')
+        W.write_bch(ps, Q, c, lo, hi, 'std'); W.write_bch(pg, Q, c, lo, hi, 'greedy')
+        if artonly:   # term-by-term model; rewritten objective only in the affine relaxation
+            row.update({f'artonly_{k}': x for k, x in solve(ps, 'splus', 1e-6, tlim, art_goal=pg).items()})
+        else:
+            for mode, p in (('std', ps), ('greedy', pg)):
+                row.update({f'{mode}_{k}': x for k, x in solve(p, 'splus', 1e-6, tlim).items()})
         pd.DataFrame([row]).to_csv(out, mode='a', header=not os.path.exists(out), index=False)
-        print(name, row['std_lb'], row['greedy_lb'], row['std_ub'], row['greedy_ub'], flush=True)
+        print(name, {k: v for k, v in row.items() if k.endswith('_lb')}, flush=True)
 
 if __name__ == '__main__':
     main()

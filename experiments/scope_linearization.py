@@ -52,7 +52,45 @@ def slab_opt(kind, Q1, Q2, lam, lo, hi, m, r, z, tlim):
 
 
 thick = lambda z: 2 * z.non_affine + z.non_affine_p + z.non_affine_n
-_sin = lambda z: (z + (-math.pi / 2)).cos()
+
+
+def _crit(fname, alpha, a, b):
+    """Points of [a, b] where the derivative of sin (cos) equals alpha."""
+    if abs(alpha) > 1:
+        return []
+    if fname == 'sin':                       # cos u = alpha
+        base = [math.acos(alpha), -math.acos(alpha)]
+    else:                                    # -sin u = alpha
+        base = [math.asin(-alpha), math.pi - math.asin(-alpha)]
+    pts = []
+    for u0 in base:
+        k0 = math.ceil((a - u0) / (2 * math.pi))
+        u = u0 + 2 * math.pi * k0
+        while u <= b:
+            pts.append(u); u += 2 * math.pi
+    return pts
+
+
+def af2_trig(z, fname):
+    """AF2 evaluation of sin(z) or cos(z) with the secant slope on the range [a, b] of z:
+    f(u) = alpha*u + c + e, where [c - r, c + r] is the exact range of f(u) - alpha*u on [a, b]
+    (min-range style linearization, valid for any affine form z)."""
+    f = math.sin if fname == 'sin' else math.cos
+    a, b = z.get_range()
+    if b - a < 1e-300:
+        alpha = 0.0
+    else:
+        alpha = (f(b) - f(a)) / (b - a)
+    pts = [a, b] + _crit(fname, alpha, a, b)
+    g = [f(u) - alpha * u for u in pts]
+    lo, hi = min(g), max(g)
+    out = alpha * z + (0.5 * (lo + hi))
+    out.non_affine += 0.5 * (hi - lo) * (1 + 1e-12) + 1e-15   # outward rounding margin
+    return out
+
+
+_sin = lambda z: af2_trig(z, 'sin')
+_cos = lambda z: af2_trig(z, 'cos')
 
 
 def main():
@@ -80,7 +118,7 @@ def main():
                             A1, b1 = B.greedy_reduction(Q1, w); A2, b2 = B.greedy_reduction(Q2, w)
                             q1 = build(A1, b1, X); q2 = build(A2, b2, X)
                         zs = {'q': q1, 'prod': q1 * q2, 'exp': (lam * q1).chebyshev_approximation(math.exp, math.log),
-                              'sin': _sin(lam * q1), 'cos': (lam * q1).cos()}
+                              'sin': _sin(lam * q1), 'cos': _cos(lam * q1)}
                     for kind, z in zs.items():
                         Wi, Wo, ok = slab_opt(kind, Q1, Q2, lam, lo, hi, m, r, z, tlim)
                         row.update({f'E_{kind}_{mode}': thick(z), f'Wi_{kind}_{mode}': Wi, f'Wo_{kind}_{mode}': Wo, f'ok_{kind}_{mode}': ok})

@@ -36,10 +36,13 @@ def parse(out):
     return r
 
 
-def solve(path, arith, eps, tlim, lin='art'):
+def solve(path, arith, eps, tlim, lin='art', art_goal=None):
     cmd = [IBEXOPT, f'--lin={lin}', f'--arith={arith}', '-r', str(eps), '-a', str(eps), '-t', str(tlim), path]
     t0 = time.perf_counter()
-    p = subprocess.run(cmd, capture_output=True, text=True, timeout=tlim * 3 + 60)
+    env = dict(os.environ)
+    if art_goal:
+        env['IBEX_ART_GOAL'] = art_goal
+    p = subprocess.run(cmd, env=env, capture_output=True, text=True, timeout=tlim * 3 + 60)
     r = parse(p.stdout + p.stderr)
     r['wall'] = time.perf_counter() - t0
     return r
@@ -51,6 +54,7 @@ def main():
     ap.add_argument('--sizes', default='4,6,8,10,12'); ap.add_argument('--instances', type=int, default=20)
     ap.add_argument('--eps', type=float, default=1e-4); ap.add_argument('--tlim', type=float, default=60)
     ap.add_argument('--groups', default='rho0.5_pos_normal,rho0.5_mix_normal,rho0.5_pos_row,rho0.5_mix_row')
+    ap.add_argument('--artonly', action='store_true', help='solve the term-by-term model, with the rewritten objective used only by the affine relaxation (needs IBEX_ART_GOAL support)')
     a = ap.parse_args()
     done = set()
     if os.path.exists(a.out):
@@ -66,6 +70,14 @@ def main():
                 Q, _, _ = B.make_instance(n, dens, dsign, dscale, rng, diag_mode=diag_mode(g))
                 c = rng.uniform(-1, 1, n); lo, hi = -np.ones(n), np.ones(n)
                 row = dict(group=g, n=n, k=k, arith=a.arith)
+                if a.artonly:
+                    ps, pg = os.path.join(tmp, 'std.bch'), os.path.join(tmp, 'greedy.bch')
+                    W.write_bch(ps, Q, c, lo, hi, 'std'); blocks = W.write_bch(pg, Q, c, lo, hi, 'greedy')
+                    r = solve(ps, a.arith, a.eps, a.tlim, art_goal=pg)
+                    row.update({f'artonly_{key}': v for key, v in r.items()}); row['n_blocks'] = len(blocks)
+                    pd.DataFrame([row]).to_csv(a.out, mode='a', header=not os.path.exists(a.out), index=False)
+                    print(g, n, k, row['artonly_status'], row['artonly_cells'], flush=True)
+                    continue
                 for mode in ('std', 'greedy'):
                     path = os.path.join(tmp, f'{mode}.bch')
                     blocks = W.write_bch(path, Q, c, lo, hi, mode)
