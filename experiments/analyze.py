@@ -10,10 +10,10 @@ import pandas as pd
 from scipy import stats
 
 GROUP_LABEL = {
-    'rho0.2_pos_normal': (r'0.2', '$+$', 'normal'),
-    'rho0.5_pos_normal': (r'0.5', '$+$', 'normal'),
-    'rho0.9_pos_normal': (r'0.9', '$+$', 'normal'),
-    'rho0.5_mix_normal': (r'0.5', r'$\pm$', 'normal'),
+    'rho0.2_pos_normal': (r'0.2', '$+$', 'fixed'),
+    'rho0.5_pos_normal': (r'0.5', '$+$', 'fixed'),
+    'rho0.9_pos_normal': (r'0.9', '$+$', 'fixed'),
+    'rho0.5_mix_normal': (r'0.5', r'$\pm$', 'fixed'),
     'rho0.5_pos_strong': (r'0.5', '$+$', 'strong'),
     'rho0.5_pos_weak':   (r'0.5', '$+$', 'weak'),
     'rho0.5_pos_row':    (r'0.5', '$+$', 'row'),
