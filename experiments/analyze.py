@@ -46,7 +46,7 @@ def fmt(x, d=2):
     return '--' if pd.isna(x) else f'{x:.{d}f}'
 
 
-def table_error(df, sizes, path, groups=None):
+def table_error(df, sizes, path, groups=None, with_rho=True):
     lines = []
     prev = None
     for g in (groups or GROUP_LABEL):
@@ -60,9 +60,9 @@ def table_error(df, sizes, path, groups=None):
                 lines.append(r'\hline')
             prev = g
             nonexact = int((~d.g_exact.astype(bool)).sum())
-            N = f'{len(d)}' + (f'$^{{{nonexact}}}$' if nonexact else '')
+            N = f'{len(d)}' + (f' ({nonexact})' if nonexact else '')
             lines.append(' & '.join([
-                rho if first else '', dd if first else '', ds if first else '', str(n), N,
+                *([rho if first else ''] if with_rho else []), dd if first else '', ds if first else '', str(n), N,
                 fmt(d.r_std.mean()),
                 f'{fmt(d.r_greedy.mean())} $\\pm$ {fmt(ci95(d.r_greedy))}',
                 fmt(d.r_lp_restr.mean()), fmt(d.r_lp_unres.mean()), fmt(d.r_spectral.mean()),
@@ -84,7 +84,7 @@ def table_wide(df, sizes, path):
                 lines.append(r'\hline')
             prev = g
             nonexact = int((~(d.g_exact.astype(bool) & d.f_exact.astype(bool))).sum())
-            N = f'{len(d)}' + (f'$^{{{nonexact}}}$' if nonexact else '')
+            N = f'{len(d)}' + (f' ({nonexact})' if nonexact else '')
             lines.append(' & '.join([
                 dd if first else '', ds if first else '', str(n), N,
                 fmt(d.r_std.mean()), fmt(d.r_greedy.mean()), fmt(d.r_lp_unres.mean()),
@@ -128,7 +128,7 @@ def main(res, out):
         table_bnb(res, os.path.join(out, 'table_bnb.tex'))
         table_bnb(res, os.path.join(out, 'table_bnb_short.tex'), sizes=[4, 8, 12])
     table_error(small, [5, 10, 20], os.path.join(out, 'table_error_short.tex'),
-                groups=['rho0.5_pos_normal', 'rho0.5_mix_normal', 'rho0.5_pos_row', 'rho0.5_mix_row'])
+                groups=['rho0.5_pos_normal', 'rho0.5_mix_normal', 'rho0.5_pos_row', 'rho0.5_mix_row'], with_rho=False)
     # summary used in the text
     s = small.groupby(['group', 'n']).agg(
         N=('k', 'size'), std=('r_std', 'mean'), greedy=('r_greedy', 'mean'), lp=('r_lp_restr', 'mean'),
